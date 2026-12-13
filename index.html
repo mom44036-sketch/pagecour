@@ -1,0 +1,1915 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.rtl.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <title>ستيب البرايفت - أكاديمية عايد</title>
+  <style>
+    *{font-family:'Cairo', sans-serif}
+    body{height:auto;min-height:100vh;background:#fff;padding-bottom:130px}
+    .youtube-container1{position:relative;width:100%;margin:14px 0 10px 0;cursor:pointer;overflow:hidden;aspect-ratio:16/9;padding:0;border-radius:16px;border:1px solid #eef2f7;background:#0f172a;isolation:isolate}
+    .youtube-thumbnail1{position:absolute;inset:0;width:100%;height:100%;background-size:cover;background-position:center;transition:filter .3s ease;pointer-events:none;z-index:1}
+    .youtube-container1:hover .youtube-thumbnail1{filter:brightness(78%)}
+    .play-button1{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:78px;height:78px;background:radial-gradient(rgba(255,255,255,.95), rgba(255,255,255,.35));border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.18);z-index:2;pointer-events:none;border:none;padding:0}
+    .play-button1::before{content:'';border-style:solid;border-width:14px 0 14px 24px;border-color:transparent transparent transparent #ff0000;margin-left:4px}
+    .youtube-container1:hover .play-button1{transform:translate(-50%,-50%) scale(1.07)}
+    .youtube-container1.is-playing1{cursor:default}
+    .youtube-container1 iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:5;background:#000}
+    :root{
+      --brand-navy:#003A5E;
+      --brand-orange:#ff9900;
+      --brand-border:#e6e9ef;
+    }
+    html{scroll-behavior:smooth}
+    .coursePg1 > .container{max-width:1260px}
+    .breadcrumbPro1{margin-bottom:14px}
+    .breadcrumbPro1 .breadcrumb{font-size:13px;font-weight:600}
+    .breadcrumbPro1 .breadcrumb a{color:#64748b;text-decoration:none;transition:.2s}
+    .breadcrumbPro1 .breadcrumb a:hover{color:var(--brand-navy)}
+    .breadcrumbPro1 .breadcrumb-item+.breadcrumb-item::before{float:right;padding-left:6px;color:#94a3b8;content:"/"}
+    .breadcrumbPro1 .breadcrumb-item.active{color:#0f172a;font-weight:700}
+    .contentCour1 .courseTitle1 h2{font-size:clamp(26px,4vw,40px)!important;line-height:1.3!important;font-weight:800;color:var(--brand-navy);margin-bottom:14px}
+    .boxBuy1{border:1px solid var(--brand-border);border-radius:16px;padding:22px;background:#fff;box-shadow:none;transition:border-color .2s ease}
+    .dualCtaSection1{margin:12px 0 6px 0}
+    .dualCta1{display:flex;gap:12px;flex-wrap:wrap;align-items:stretch}
+    .btnPro1{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 26px;border-radius:14px;font-weight:800;font-size:15px;text-decoration:none;transition:all .22s ease;min-width:190px;box-sizing:border-box;line-height:1.25;text-align:center}
+    .btnPro-primary1{background:linear-gradient(180deg,#ffb341 0%, #ff9900 100%);color:#003A5E;border:1px solid #e68a00;box-shadow:0 10px 22px rgba(255,153,0,.28)}
+    .btnPro-primary1:hover{transform:translateY(-1px);box-shadow:0 14px 28px rgba(255,153,0,.34);color:#003A5E}
+    .btnPro-secondary1{background:#fff;color:#003A5E;border:2px solid #003A5E;box-shadow:0 6px 18px rgba(0,58,94,.06)}
+    .btnPro-secondary1:hover{background:#003A5E;color:#fff}
+    .dualCtaSection1 .text-right{font-size:11px;color:#6b7a8a;font-weight:600;line-height:1.5}
+    /* تابلت: جنب بعض بعرض متساوٍ */
+    @media(max-width:991.98px){
+      .dualCta1{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+      .dualCta1 .btnPro1{width:100%;min-width:0;height:auto;min-height:52px;padding:12px 14px;font-size:14px;gap:8px}
+    }
+    /* موبايل: عمودي كامل العرض */
+    @media(max-width:575.98px){
+      .dualCta1{grid-template-columns:1fr;gap:10px}
+      .dualCta1 .btnPro1{min-height:50px;padding:13px 16px;font-size:14.5px;border-radius:12px;gap:8px}
+      .dualCta1 .btnPro1 i{font-size:16px}
+      .dualCtaSection1 .text-right{font-size:10.5px;margin-top:8px!important;text-align:center!important}
+    }
+    /* شاشات ضيقة جداً */
+    @media(max-width:380px){
+      .dualCta1 .btnPro1{font-size:13.5px;padding:12px 12px;min-height:48px}
+    }
+    .contentPro1{border:1px solid var(--brand-border);border-radius:16px;overflow:hidden;background:#fff;box-shadow:none;margin-top:22px}
+    .contentPro__header1{padding:16px 18px;display:flex;align-items:center;justify-content:space-between;background:#fbfcfe;border-bottom:1px solid #eef2f7;flex-wrap:wrap;gap:10px}
+    .contentPro__title1{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--brand-navy);font-size:17px}
+    .contentPro__title1 i{width:36px;height:36px;background:#003A5E;color:#fff;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;font-size:17px}
+    .contentPro__meta1{display:flex;gap:8px;flex-wrap:wrap}
+    .contentPro__meta1 span{background:#fff;border:1px solid var(--brand-border);border-radius:999px;padding:5px 11px;font-size:11px;font-weight:700;color:#44566a;display:inline-flex;gap:5px;align-items:center}
+    .accordionPro1 .accordion-item{border:1px solid #e2e8f0;border-radius:14px!important;overflow:hidden;margin-bottom:20px;background:#fff}
+    .accordionPro1 .accordion-button{padding:16px 18px;font-weight:800;color:var(--brand-navy);background:#f7fafc!important;box-shadow:none;gap:12px;font-size:14px;border:none}
+    .accordionPro1 .accordion-button:not(.collapsed){background:#f0f5fa!important;color:var(--brand-navy)}
+    .accordionPro1 .accordion-button::after{margin-right:auto;margin-left:0}
+    .moduleIcon1{width:34px;height:34px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;font-size:17px;flex:0 0 34px;border:1px solid #e6e9ef}
+    .moduleIcon1.video{background:#e3f2fd;color:#1565c0;border-color:#bbdefb}
+    .moduleIcon1.doc{background:#fff3e0;color:#ef6c00;border-color:#ffe0b2}
+    .moduleIcon1.quiz{background:#e8f5e9;color:#2e7d32;border-color:#c8e6c9}
+    .lessonList1{padding:0!important;display:flex!important;flex-direction:column!important;gap:0!important;background:#fcfdfe!important}
+    .lessonRow1{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 18px!important;margin:0!important;border-radius:0!important;border-bottom:1px solid #eef2f7!important;position:relative;transition:all .18s ease!important;background:#fcfdfe}
+    .lessonRow1:last-child{border-bottom:none!important;margin-bottom:20px!important}
+    .lessonRow1:hover{background:linear-gradient(90deg,#f5f8fc 0%, #fcfdfe 100%)!important;padding-right:22px!important}
+    .lessonRow__left1{flex:1;display:flex;align-items:center;gap:10px}
+    .lessonRow__icon1{width:28px;height:28px;border-radius:8px;background:#fff;color:#4a5d74;display:inline-flex;align-items:center;justify-content:center;font-size:14px;flex:0 0 28px;border:1px solid #e6f0ff}
+    .lessonRow__name1{font-size:13px;font-weight:700;color:#1e293b;line-height:1.5}
+    .lessonRow__meta1 span{font-size:11px;color:#6b7a8a;display:inline-flex;gap:4px;align-items:center;background:#fff;border:1px solid #e6f0ff;padding:4px 8px;border-radius:999px}
+    .includesPro1{border:1px solid #eef2f7;border-radius:14px;background:#fff;overflow:hidden;margin-top:14px}
+    .includesPro__head1{padding:12px 14px;background:#fbfcfe;border-bottom:1px solid #eef2f7;display:flex;align-items:center;justify-content:space-between}
+    .includesPro__head1 b{font-size:13px;font-weight:800;color:#0f172a;display:flex;align-items:center;gap:8px}
+    .includesPro__head1 b i{width:30px;height:30px;background:#0f172a;color:#fff;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;font-size:14px}
+    .includesPro__head1 span{font-size:11px;color:#64748b;background:#fff;border:1px solid #eef2f7;border-radius:999px;padding:4px 10px;font-weight:700}
+    .includesPro__grid1{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:10px}
+    .includesPro__item1{background:#f8fafc;border:1px solid #f1f5f9;border-radius:12px;padding:10px 11px;display:flex;align-items:center;gap:10px;min-width:0;transition:.15s}
+    .includesPro__item1:hover{background:#fff;border-color:#e2e8f0;transform:none;box-shadow:none}
+    .includesPro__item1 i{width:36px;height:36px;border-radius:10px;background:#fff;border:1px solid #eef2f7;display:inline-flex;align-items:center;justify-content:center;font-size:16px;color:#003A5E;flex:0 0 36px}
+    .includesPro__item__text1{display:flex;flex-direction:column;gap:1px;min-width:0}
+    .includesPro__item__text1 small{font-size:11px;color:#64748b;font-weight:600;line-height:1.1}
+    .includesPro__item__text1 b{font-size:12.5px;color:#0f172a;font-weight:800;line-height:1.2}
+    .sidebarCourseImg1{border:1px solid #eef2f7;border-radius:16px;overflow:hidden;background:#fff;box-shadow:none;padding:12px}
+    .sidebarCourseImg1 img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;border-radius:12px}
+    .mobileBuyBar1{position:fixed;bottom:0;left:0;right:0;z-index:60;background:#fff;border-top:1px solid #e6e9ef;box-shadow:0 -10px 28px rgba(0,58,94,.1);padding:10px 12px 12px;display:flex;flex-direction:column;gap:10px}
+    .mobileBuyBar__top1{display:flex;align-items:center;justify-content:space-between;gap:10px}
+    .mobileBuyBar__price1{display:flex;align-items:baseline;gap:8px;min-width:0;flex-wrap:wrap}
+    .mobileBuyBar__current1{font-weight:900;color:#ff9900;font-size:20px;line-height:1.1}
+    .mobileBuyBar__current1 small{font-size:12px;color:#5a6d80;font-weight:600}
+    .mobileBuyBar__old1{font-size:12px;color:#94a3b8;text-decoration:line-through;font-weight:600}
+    .mobileBuyBar__badge1{background:#ecfdf5;color:#047857;border:1px solid #6ee7b7;font-size:10px;font-weight:800;padding:3px 8px;border-radius:999px;white-space:nowrap}
+    .mobileBuyBar__actions1{display:grid;grid-template-columns:1fr 1fr 1.15fr;gap:8px;width:100%}
+    .mobileBuyBar__btn1{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:44px;padding:0 10px;border-radius:12px;font-weight:800;font-size:12.5px;text-decoration:none;border:none;cursor:pointer;transition:all .2s ease;white-space:nowrap;line-height:1.2}
+    .mobileBuyBar__btn1:active{transform:scale(.97)}
+    .mobileBuyBar__btn--tabby1{background:#f1f5f9;color:#475569;border:1.5px solid #e2e8f0;box-shadow:none}
+    .mobileBuyBar__btn--tabby1:hover{background:#e2e8f0;color:#334155;box-shadow:none}
+    .mobileBuyBar__btn--tabby1 .mbLogo1{width:20px;height:14px;background:#64748b;border-radius:4px;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;flex:0 0 20px}
+    .mobileBuyBar__btn--tabby1 .mbLogo1 img{width:100%;height:100%;object-fit:contain;filter:brightness(0) invert(1)}
+    .mobileBuyBar__btn--tamara1{background:#f1f5f9;color:#475569;border:1.5px solid #e2e8f0;box-shadow:none}
+    .mobileBuyBar__btn--tamara1:hover{background:#e2e8f0;color:#334155;box-shadow:none}
+    .mobileBuyBar__btn--tamara1 .mbLogo1{
+      width:22px;height:16px;flex:0 0 22px;
+      background:#64748b;
+      border-radius:4px;
+      display:inline-flex;align-items:center;justify-content:center;
+      overflow:hidden;
+      box-shadow:none;
+    }
+    .mobileBuyBar__btn--tamara1 .mbLogo1 span{
+      color:#fff;font-weight:900;font-size:7px;letter-spacing:-.2px;line-height:1;
+      font-family:'Cairo',sans-serif;
+    }
+    .mobileBuyBar__btn--cta1{background:linear-gradient(180deg,#ffb341 0%, #ff9900 100%);color:#003A5E;border:1px solid #e68a00;box-shadow:0 4px 12px rgba(255,153,0,.28)}
+    .mobileBuyBar__btn--cta1:hover{color:#003A5E;box-shadow:0 6px 16px rgba(255,153,0,.36)}
+    @media(max-width:420px){
+      .mobileBuyBar__actions1{grid-template-columns:1fr 1fr;gap:7px}
+      .mobileBuyBar__btn--cta1{grid-column:1 / -1}
+      .mobileBuyBar__btn1{font-size:11.5px;height:42px;padding:0 8px}
+    }
+    .phone-dotted1{font-weight:800;color:rgb(99,99,3);text-decoration:none!important;border-bottom:1px dashed rgba(99,99,3,0.8);padding-bottom:2px;transition:all 0.2s ease;cursor:pointer;display:inline-flex;align-items:center;gap:5px;font-size:12px!important}
+    .alertMessage1{border:1px solid rgba(103,103,1,0.15)!important;padding:14px 14px!important;border-radius:10px!important;background-color:rgb(255,255,184)}
+    .alertMessage1 h5{font-size:13.5px!important;font-weight:800;color:rgb(99,99,3);margin-bottom:0;letter-spacing:-0.2px}
+    .alertMessage1 ul li{font-size:12px!important;line-height:1.6!important;color:rgb(99,99,3)}
+    .alertMessage1 .iconAlert1 img{width:34px!important;height:34px!important}
+    .tabsProNav1{position:sticky;top:0;z-index:40;background:#fff;border-bottom:none;margin-top:26px!important;padding-top:20px!important;padding-bottom:0!important;overflow:visible!important}
+    .tabsProNav1 #nav-tab1{flex-wrap:nowrap!important;overflow-x:auto!important;overflow-y:hidden!important;scrollbar-width:none!important;-ms-overflow-style:none!important;gap:6px!important;border-bottom:1px solid #eef2f7!important;padding:0 4px 6px 4px!important;background:#fff!important;cursor:grab;user-select:none;-webkit-overflow-scrolling:touch;scroll-behavior:smooth}
+    .tabsProNav1 #nav-tab1::-webkit-scrollbar{display:none!important;height:0;width:0}
+    .tabsProNav1 .nav-link{white-space:nowrap!important;font-size:13px!important;padding:11px 18px!important;border:1px solid #d6e8ff!important;border-bottom:3px solid transparent!important;border-radius:12px 12px 0 0!important;background:#f0f7ff!important;color:#334e68!important;font-weight:700!important;display:inline-flex!important;align-items:center!important;gap:6px!important;flex:0 0 auto!important;transition:all .22s ease!important;position:relative;top:1px}
+    .tabsProNav1 .nav-link:hover{background:#e3efff!important;border-color:#bcd9ff!important;color:#003A5E!important;transform:translateY(-1px)}
+    .tabsProNav1 .nav-link.active{background:linear-gradient(180deg,#e8f2ff 0%, #d6e8ff 100%)!important;color:#003A5E!important;border:1px solid #a8ccff!important;border-bottom:3px solid #3b82f6!important;box-shadow:0 -4px 12px rgba(59,130,246,.12), 0 4px 10px rgba(0,58,94,.04)!important;font-weight:800!important}
+    .tabsProNav1::after{content:'';display:block;position:relative;height:20px;background:#fff;width:100%;margin-top:-1px;z-index:1;pointer-events:none}
+    .tabsProNav1.is-stuck1{box-shadow:0 8px 24px -16px rgba(0,58,94,.25)!important}
+    #nav-tabContent1{margin-top:0!important;padding-top:2px!important;position:relative;z-index:0}
+    .contentSection1{scroll-margin-top:130px;position:relative;padding-top:10px}
+    .contentSection1 + .contentSection1{margin-top:48px!important;padding-top:28px;border-top:1px dashed #e2e8f0}
+    .sectionBadge1{display:inline-flex;align-items:center;gap:8px;background:#f0f7ff;border:1px solid #bfdbfe;color:#1e40af;font-weight:800;font-size:12px;padding:6px 14px;border-radius:999px;margin-bottom:14px;letter-spacing:.2px}
+    .sectionBadge1 i{width:22px;height:22px;background:#003A5E;color:#fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
+    @media (min-width:992px){
+      .sidebarWrapper1{position:relative}
+      .boxBuy1.is-fixed1{position:fixed;top:86px;z-index:20;width:calc((100% - 24px) * 0.333333 - 24px);max-width:min(380px, calc(33.333vw - 40px));box-shadow:none;border:1px solid var(--brand-border);animation:slideDown .3s ease}
+      .boxBuy1.is-fixed1 + .includesPro1{visibility:hidden}
+      .boxBuyPlaceholder1{display:none}
+      .boxBuyPlaceholder1.is-active1{display:block}
+    }
+    @media (min-width:992px) and (max-width:1199px){
+      .boxBuy1{padding:18px}
+      .boxBuy1 .priceCurrent1{font-size:24px!important}
+      .includesPro__grid1{grid-template-columns:1fr}
+    }
+    @media (max-width:991px){
+      .boxBuy1,.includesPro1,.sidebarCourseImg1{box-shadow:none}
+    }
+    @keyframes slideDown{from{transform:translateY(-10px);opacity:.9}to{transform:translateY(0);opacity:1}}
+    .tabbyAlert1{background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;overflow:hidden;cursor:pointer;transition:border-color .2s ease;box-shadow:none}
+    .tabbyAlert1:hover{transform:none;box-shadow:none;border-color:#cbd5e1}
+    .tabbyAlert__top1{display:flex;align-items:center;gap:12px;padding:12px 14px;background:#f1f5f9;border-bottom:none}
+    .tabbyAlert__logo1{width:58px;height:36px;flex:0 0 58px;background:#64748b;border-radius:9px;display:flex;align-items:center;justify-content:center;padding:5px 8px;box-shadow:none}
+    .tabbyAlert__logo1 img{width:100%;height:100%;object-fit:contain;filter:brightness(0) invert(1)}
+    .tabbyAlert__title1{font-weight:800;font-size:13.5px;color:#334155}
+    .tabbyAlert__badge1{margin-right:auto;background:#e2e8f0;color:#475569;border:1px solid #cbd5e1;font-size:11px;font-weight:800;padding:5px 11px;border-radius:999px;white-space:nowrap}
+    .tabbyAlert__instructions1{display:none}
+    .btnWhatsSupport1{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;background:#e8f7ed;border:1px solid #b7e9c6;color:#0f5d2a;font-weight:800;font-size:14px;padding:13px 16px;border-radius:12px;text-decoration:none;margin-top:16px;transition:.2s}
+    .btnWhatsSupport1:hover{background:#d1f0d8;color:#0f5d2a}
+    .btnWhatsSupport--tamara1{background:#e8f7ed;border:1px solid #b7e9c6;color:#0f5d2a}
+    .btnWhatsSupport--tamara1:hover{background:#d1f0d8;color:#0f5d2a}
+    .tamaraAlert1{background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;overflow:hidden;cursor:pointer;transition:border-color .2s ease;box-shadow:none;margin-top:12px}
+    .tamaraAlert1:hover{transform:none;box-shadow:none;border-color:#cbd5e1}
+    .tamaraAlert__top1{display:flex;align-items:center;gap:12px;padding:12px 14px;background:#f1f5f9;border-bottom:none}
+    .tamaraAlert__logo1{width:58px;height:36px;flex:0 0 58px;background:#64748b;border-radius:9px;display:flex;align-items:center;justify-content:center;padding:5px 8px;box-shadow:none;color:#fff;font-weight:900;font-size:13px;letter-spacing:-.3px}
+    .tamaraAlert__title1{font-weight:800;font-size:13.5px;color:#334155}
+    .tamaraAlert__badge1{margin-right:auto;background:#e2e8f0;color:#475569;border:1px solid #cbd5e1;font-size:11px;font-weight:800;padding:5px 11px;border-radius:999px;white-space:nowrap}
+    .tamaraAlert__instructions1{display:none}
+    .modal-body-scroll1{max-height:min(60vh,420px);overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;padding:18px}
+    .modal-footer-fixed1{padding:14px 18px 16px;background:#fff;border-top:1px solid #eef2f7;flex-shrink:0}
+    .modal-footer-fixed1 .btnWhatsSupport1{margin-top:0}
+    .btnDownloadSchedule1{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;background:linear-gradient(180deg,#e8f7ed 0%, #d1f0d8 100%);border:1px solid #b7e9c6;color:#0f5d2a;font-weight:800;font-size:14px;padding:13px 16px;border-radius:12px;text-decoration:none;margin-top:16px;transition:all .22s ease;box-shadow:0 4px 12px rgba(15,93,42,.12)}
+    .btnDownloadSchedule1:hover{background:#003A5E;border-color:#003A5E;color:#fff;box-shadow:0 8px 20px rgba(0,58,94,.25)}
+    .reviewsCarouselWrap1{background:#fff;border:1px solid #eef2f7;border-radius:16px;overflow:hidden;box-shadow:none}
+    .reviewsCarouselWrap1 .carousel-item img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:0;user-select:none;-webkit-user-drag:none;pointer-events:none}
+    .reviewsCarouselWrap1 .carousel{touch-action:pan-y;cursor:grab}
+    .reviewsCarouselWrap1 .carousel:active{cursor:grabbing}
+    .reviewsCarouselNav1{display:flex;align-items:center;justify-content:center;gap:14px;padding:14px 16px 16px;background:#fbfcfe;border-top:1px solid #eef2f7}
+    .reviewsCarouselNav1 .carousel-control-prev,.reviewsCarouselNav1 .carousel-control-next{position:static;width:42px;height:42px;background:#fff;border-radius:50%;opacity:1;border:1.5px solid #dbeafe;box-shadow:0 2px 8px rgba(0,58,94,.08);display:inline-flex;align-items:center;justify-content:center;color:#003A5E;transition:all .2s ease;transform:none}
+    .reviewsCarouselNav1 .carousel-control-prev:hover,.reviewsCarouselNav1 .carousel-control-next:hover{background:#003A5E;color:#fff;border-color:#003A5E;box-shadow:0 4px 14px rgba(0,58,94,.18)}
+    .reviewsCarouselNav1 .carousel-control-prev i,.reviewsCarouselNav1 .carousel-control-next i{font-size:18px;font-weight:700}
+    .reviewsCarouselCounter1{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #e6eef8;border-radius:999px;padding:6px 14px;font-size:12.5px;font-weight:700;color:#334155;min-width:110px;justify-content:center}
+    .reviewsCarouselCounter1 b{color:#003A5E;font-weight:900}
+    .reviewsCarouselDots1{display:flex;gap:6px;align-items:center}
+    .reviewsCarouselDots1 button{width:8px;height:8px;border-radius:50%;background:#cbd5e1;border:none;opacity:.7;padding:0;transition:all .2s ease;cursor:pointer}
+    .reviewsCarouselDots1 button.active{opacity:1;background:#003A5E;width:20px;border-radius:999px}
+
+    .suitableFor1{padding:0!important;overflow:hidden!important;background:#fff!important;border:1px solid #e8eef5!important;border-radius:16px!important;box-shadow:none}
+    .suitableFor1 > h4{padding:18px 20px 14px 20px!important;margin:0!important;border-bottom:1px solid #f1f5f9!important;background:linear-gradient(180deg,#fbfdff 0%, #f8fbff 100%)!important;font-weight:900!important;color:#0f172a!important;display:flex;align-items:center;gap:10px;font-size:16px!important}
+    .suitableIntro1{padding:12px 20px!important;margin:0!important;font-size:13px;color:#64748b;line-height:1.7;font-weight:600;background:#fff}
+    .suitableGrid1{padding:14px!important;gap:14px!important;display:grid;grid-template-columns:1fr 1fr}
+    @media(max-width:768px){.suitableGrid1{grid-template-columns:1fr}}
+    .suitableBlock1{border-radius:12px!important;padding:16px!important;position:relative!important;border-width:1px!important;box-shadow:none}
+    .suitableBlock--yes1{background:linear-gradient(180deg,#f0fdf4 0%, #f6fef8 100%)!important;border-color:#bbf7d0!important}
+    .suitableBlock--no1{background:linear-gradient(180deg,#fef2f2 0%, #fffbfb 100%)!important;border-color:#fecaca!important}
+    .suitableBlock__head1{font-size:13.5px!important;font-weight:900!important;margin-bottom:14px!important;display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;width:fit-content}
+    .suitableBlock--yes1 .suitableBlock__head1{background:#dcfce7;color:#166534!important;border:1px solid #bbf7d0}
+    .suitableBlock--no1 .suitableBlock__head1{background:#fee2e2;color:#991b1b!important;border:1px solid #fecaca}
+    .suitableBlock1 ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+    .suitableBlock1 li{display:flex;gap:10px;align-items:flex-start;font-size:12.8px;line-height:1.6;color:#1e293b;background:#fff;border:1px solid rgba(0,0,0,.06);border-radius:10px;padding:10px 12px;box-shadow:none;transition:border-color .15s ease}
+    .suitableBlock1 li:hover{transform:none;box-shadow:none}
+    .suitableBlock--yes1 li{border-color:#dcfce7}
+    .suitableBlock--no1 li{border-color:#fee2e2;color:#475569}
+
+    .instructorPro1{
+      background:#fff;
+      border:1px solid #e8eef5;
+      border-radius:16px;
+      overflow:hidden;
+      box-shadow:none;
+      position:relative;
+    }
+    .instructorPro__cover1{
+      height:120px;
+      background:#e8f2ff;
+      position:relative;overflow:hidden;
+    }
+    .instructorPro__cover1::before{display:none}
+    .instructorPro__coverPattern1{display:none}
+    .instructorPro__coverCanvas1{display:none}
+    .instructorPro__body1{padding:22px 22px 20px 22px;background:#fff}
+    .instructorPro__headerTop1{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:18px}
+    .instructorPro__mainInfo1{display:flex;gap:16px;align-items:center;flex:1}
+    .instructorPro__logoBox1{
+      width:64px;height:64px;border-radius:14px;background:#003A5E;border:1px solid #003A5E;
+      display:flex;align-items:center;justify-content:center;box-shadow:none;
+      overflow:visible;padding:0;position:relative;flex-shrink:0;color:#fff;
+    }
+    .instructorPro__logoBox1 > i{font-size:28px;line-height:1}
+    .instructorPro__logoBox1 img{display:none}
+    .instructorPro__logoBox1 .verifyBadge1{
+      position:absolute;bottom:-4px;left:-4px;width:22px;height:22px;border-radius:50%;
+      background:#1d9bf0;color:#fff;border:2px solid #fff;
+      display:flex;align-items:center;justify-content:center;font-size:11px;line-height:1;
+      z-index:2;
+    }
+    .instructorPro__mainText1 h5{margin:0 0 4px 0;font-weight:900;color:#0f172a;font-size:20px;letter-spacing:-.3px}
+    .instructorPro__mainText1 p{margin:0;color:#64748b;font-size:13px;font-weight:600;line-height:1.6}
+    .instructorPro__badgeLive1{background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;font-size:11px;font-weight:800;padding:6px 12px;border-radius:999px;display:inline-flex;gap:6px;align-items:center;white-space:nowrap}
+    .instructorPro__statsNew1{
+      display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 18px 0;
+      background:#f8fbff;border:1px solid #e6efff;border-radius:14px;padding:12px;
+    }
+    .instructorPro__statsNew1 > div{text-align:center;position:relative;padding:6px 0}
+    .instructorPro__statsNew1 > div + div::before{content:'';position:absolute;right:0;top:20%;bottom:20%;width:1px;background:#e6efff}
+    .instructorPro__statsNew1 b{display:flex;align-items:center;justify-content:center;gap:5px;font-size:19px;font-weight:900;color:#0f172a;line-height:1}
+    .instructorPro__statsNew1 small{font-size:11px;color:#64748b;font-weight:700;margin-top:5px;display:block}
+    .instructorPro__bioNew1{
+      background:linear-gradient(180deg,#ffffff 0%, #fbfdff 100%);border:1px solid #eaf0f8;border-radius:14px;padding:14px 16px;
+      font-size:13.5px;line-height:1.9;color:#334155;text-align:justify;
+    }
+    .instructorPro__bioNew1 b{color:#0f172a;font-weight:800}
+    .instructorTeamGrid1{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px}
+    @media(max-width:991px){
+      .instructorTeamGrid1{grid-template-columns:1fr}
+      .instructorTeamGrid1 .instructorTeamCard1{grid-column:auto !important}
+    }
+    .instructorTeamCard1{
+      background:#fff;border:1px solid #eef2f7;border-radius:12px;padding:13px 14px;
+      display:flex;gap:12px;align-items:flex-start;transition:border-color .15s ease;box-shadow:none
+    }
+    .instructorTeamCard1:hover{transform:none;box-shadow:none;border-color:#d0dbe8}
+    .instructorTeamCard__avatar1{width:44px;height:44px;border-radius:50%;overflow:hidden;flex:0 0 44px;border:1px solid #eef2f7;background:#f1f5f9}
+    .instructorTeamCard__avatar1 img{width:100%;height:100%;object-fit:cover;display:block}
+    .instructorTeamCard__info1 b{display:block;font-size:13.5px;font-weight:800;color:#0f172a;margin-bottom:2px}
+    .instructorTeamCard__info1 span{display:block;font-size:11.5px;color:#64748b;line-height:1.5;font-weight:600}
+    .instructorTeamCard__info1 small{display:inline-flex;margin-top:6px;background:#f0f7ff;border:1px solid #dbeafe;color:#1e40af;font-size:10px;font-weight:700;padding:3px 8px;border-radius:999px}
+    .instructorPro__tagsNew1{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+    .instructorPro__tagsNew1 span{
+      font-size:11.5px;font-weight:700;background:#fff;border:1px solid #e2e8f0;padding:7px 12px;border-radius:999px;color:#334155;
+      display:inline-flex;gap:6px;align-items:center
+    }
+
+    .resultsHeaderPro1{
+      background:#fff;
+      border:1px solid #e5eaf0;
+      border-radius:14px;
+      padding:0;
+      overflow:hidden;
+      box-shadow:none;
+      position:relative;
+      margin-bottom:16px;
+    }
+    .resultsHeaderPro__inner1{padding:18px 20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+    .resultsHeaderPro__left1{display:flex;gap:14px;align-items:center;flex:1;min-width:240px}
+    .resultsHeaderPro__icon1{
+      width:44px;height:44px;border-radius:10px;
+      background:#003A5E;
+      color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;flex:0 0 44px;
+      box-shadow:none;
+      position:relative;
+    }
+    .resultsHeaderPro__icon1::after{display:none}
+    .resultsHeaderPro__titleRow1{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:2px}
+    .resultsHeaderPro__titleRow1 h5{margin:0;font-weight:700;color:#0f172a;font-size:15px;letter-spacing:-.2px;line-height:1.4}
+    .resultsHeaderPro__sub1{margin:0;color:#64748b;font-size:12.5px;font-weight:500;line-height:1.5}
+    .resultsHeaderPro__growth1{
+      background:#f0fdf4;border:1px solid #bbf7d0;color:#166534;
+      font-size:11px;font-weight:700;padding:4px 9px;border-radius:6px;display:inline-flex;gap:5px;align-items:center
+    }
+    .resultsHeaderPro__left1 p{margin:0;color:#64748b;font-size:13px;font-weight:500;line-height:1.6}
+    .resultsHeaderPro__badges1{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+    .resultsHeaderPro__badges1 span{
+      font-size:11px;font-weight:600;background:#f8fafc;border:1px solid #e8edf3;color:#475569;padding:4px 9px;border-radius:6px;display:inline-flex;gap:5px;align-items:center
+    }
+    .resultsHeaderPro__stats1{display:flex;gap:10px;align-items:center}
+    .resultsHeaderPro__stat1{
+      background:#f8fafc;border:1px solid #e8edf3;border-radius:10px;padding:12px 14px;min-width:120px;
+      display:flex;gap:10px;align-items:center;box-shadow:none;
+    }
+    .resultsHeaderPro__statIcon1{
+      width:36px;height:36px;border-radius:8px;background:#fff;border:1px solid #e8edf3;color:#003A5E;
+      display:flex;align-items:center;justify-content:center;font-size:16px;flex:0 0 36px;
+    }
+    .resultsHeaderPro__stat1 b{display:block;font-size:18px;font-weight:800;color:#0f172a;line-height:1}
+    .resultsHeaderPro__stat1 small{display:block;font-size:11px;color:#64748b;font-weight:600;margin-top:3px}
+    @media(max-width:768px){
+      .resultsHeaderPro__inner1{flex-direction:column;align-items:stretch;padding:16px}
+      .resultsHeaderPro__stats1{width:100%;display:grid;grid-template-columns:1fr 1fr}
+      .resultsHeaderPro__stat1{min-width:0}
+    }
+
+    .finalCtaPro1{
+      position:relative;
+      margin-top:36px;
+      border-radius:24px;
+      overflow:hidden;
+      background:#020a18;
+      border:1px solid rgba(255,255,255,.08);
+      box-shadow:0 20px 60px rgba(2,10,24,.35);
+      isolation:isolate;
+    }
+    .finalCtaPro1 #finalCtaCanvas1{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:.85}
+    .finalCtaPro__bgOrbs1{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+    .finalCtaPro__bgOrbs1 .orb{position:absolute;border-radius:50%;filter:blur(32px);mix-blend:screen;opacity:.7;animation:orbFloat 14s ease-in-out infinite}
+    .finalCtaPro__bgOrbs1 .orb1{width:520px;height:520px;left:-120px;top:-180px;background:radial-gradient(circle at 30% 30%, #1d6fa5 0%, #0a2f4f 55%, transparent 70%)}
+    .finalCtaPro__bgOrbs1 .orb2{width:460px;height:460px;right:-100px;top:-60px;background:radial-gradient(circle at 50% 50%, #ff9900 0%, #ff6a00 35%, transparent 70%);opacity:.32}
+    .finalCtaPro__bgOrbs1 .orb3{width:680px;height:680px;left:30%;bottom:-320px;background:radial-gradient(circle at 50% 50%, #0ea5e9 0%, #003A5E 55%, transparent 72%);opacity:.42}
+    @keyframes orbFloat{0%,100%{transform:translate3d(0,0,0) scale(1)}33%{transform:translate3d(18px,-22px,0) scale(1.06)}66%{transform:translate3d(-14px,16px,0) scale(.96)}}
+    .finalCtaPro__content1{
+      position:relative;z-index:2;
+      display:flex;justify-content:space-between;gap:28px;align-items:center;
+      padding:30px 28px;
+      background:linear-gradient(180deg, rgba(255,255,255,.06) 0%, rgba(255,255,255,.02) 100%);
+    }
+    .finalCtaPro__left1{flex:1;min-width:280px;max-width:600px}
+    .finalCtaPro__badge1{
+      display:inline-flex;align-items:center;gap:7px;
+      background:rgba(255,153,0,.12);border:1px solid rgba(255,153,0,.28);color:#ffb341;
+      font-size:12px;font-weight:800;padding:7px 12px;border-radius:999px;margin-bottom:14px;
+    }
+    .finalCtaPro__left1 h3{
+      margin:0 0 8px 0;font-weight:900;color:#fff;font-size:clamp(22px,3vw,28px);line-height:1.25;
+    }
+    .finalCtaPro__left1 > p{
+      margin:0;color:rgba(255,255,255,.82);font-size:13.5px;line-height:1.7;font-weight:500;
+    }
+    .finalCtaPro__right1{flex:0 0 300px;display:flex;flex-direction:column;gap:10px;align-items:stretch;text-align:center}
+    .finalCtaPro__btnPrimary1{
+      background:linear-gradient(180deg,#ffd07a 0%, #ffb341 10%, #ff9900 100%);
+      color:#1a2a3a;font-weight:900;font-size:15px;padding:15px 22px;border-radius:14px;text-decoration:none;
+      display:inline-flex;align-items:center;justify-content:center;gap:10px;
+      border:1px solid #ffb341;box-shadow:0 12px 28px rgba(255,153,0,.32);
+      transition:all .24s ease;
+    }
+    .finalCtaPro__btnPrimary1:hover{transform:translateY(-2px);box-shadow:0 18px 36px rgba(255,153,0,.38);color:#1a2a3a}
+    .finalCtaPro__btnSub1{font-size:11.5px;color:rgba(255,255,255,.62);font-weight:600}
+    @media(max-width:992px){
+      .finalCtaPro__content1{flex-direction:column;align-items:stretch;padding:24px 20px}
+      .finalCtaPro__right1{flex:1 1 auto}
+    }
+
+    .privateIntroBox1{
+      background:#fff;
+      border:1px solid #e6eef8;
+      border-radius:16px;
+      padding:22px;
+      margin-top:18px;
+      box-shadow:none;
+      position:relative;overflow:hidden;
+    }
+    .privateIntroBox1::before{display:none}
+    .privateIntroBox1 h4{font-weight:900;color:#0f172a;font-size:18px;margin-bottom:10px;display:flex;align-items:center;gap:10px}
+    .privateIntroBox1 h4 i{width:36px;height:36px;background:#003A5E;color:#fff;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;font-size:18px}
+    .privateIntroBox1 p{font-size:13.5px;line-height:1.9;color:#334155;margin-bottom:12px}
+    .privateIntroBox1 .highlightLink1{color:#0ea5e9;font-weight:800;text-decoration:none;border-bottom:1px dashed #0ea5e9}
+    .privateFeaturesGrid1{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+    @media(max-width:768px){.privateFeaturesGrid1{grid-template-columns:1fr}}
+    .privateFeatureItem1{
+      background:#fff;border:1px solid #eef2f7;border-radius:12px;padding:12px 14px;display:flex;gap:10px;align-items:flex-start;
+      transition:border-color .15s ease;box-shadow:none
+    }
+    .privateFeatureItem1:hover{transform:none;box-shadow:none;border-color:#d0dbe8}
+    .privateFeatureItem1 i{width:32px;height:32px;border-radius:9px;background:#f0f7ff;color:#003A5E;display:inline-flex;align-items:center;justify-content:center;font-size:14px;flex:0 0 32px;border:1px solid #dbeafe}
+    .privateFeatureItem1 b{display:block;font-size:12.5px;color:#0f172a;font-weight:800;line-height:1.4;margin-bottom:2px}
+    .privateFeatureItem1 span{font-size:11.5px;color:#64748b;line-height:1.5}
+    .privateAudienceGrid1{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+    @media(max-width:768px){.privateAudienceGrid1{grid-template-columns:1fr 1fr}}
+    .privateAudienceItem1{background:#fff;border:1px solid #eef2f7;border-radius:12px;padding:14px;text-align:center;transition:.2s}
+    .privateAudienceItem1 i{width:40px;height:40px;background:#f8fafc;border:1px solid #eef2f7;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;color:#003A5E;font-size:18px;margin-bottom:8px}
+    .privateAudienceItem1 b{font-size:12.5px;color:#0f172a;display:block;font-weight:800}
+    .privatePillarsGrid1{display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px}
+    .privatePillar1{border:1px solid #eef2f7;border-radius:14px;padding:16px;background:#fff;display:flex;gap:14px}
+    .privatePillar__num1{width:36px;height:36px;border-radius:10px;background:#003A5E;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:14px;flex:0 0 36px}
+    .privatePillar1 b{font-size:14px;color:#0f172a;font-weight:800;display:block;margin-bottom:4px}
+    .privatePillar1 span{font-size:12.5px;color:#475569;line-height:1.7}
+    .whyPrivateBox1{background:linear-gradient(180deg,#fff 0%, #f8fbff 100%);border:1px dashed #bfdbfe;border-radius:14px;padding:16px;margin-top:16px}
+    .whyPrivateBox1 ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+    .whyPrivateBox1 li{display:flex;gap:8px;font-size:12.8px;color:#334155;line-height:1.6}
+    .whyPrivateBox1 li i{color:#16a34a;margin-top:2px}
+
+    .includesOverview__grid1{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+    @media (max-width:768px){.includesOverview__grid1{grid-template-columns:1fr}}
+    .includesOverview__item1{background:#fff;border:1px solid #eef2f7;border-radius:12px;padding:14px;display:flex;gap:12px;align-items:flex-start}
+    .includesOverview__item1 i{width:38px;height:38px;border-radius:10px;background:#f8fafc;border:1px solid #eef2f7;display:inline-flex;align-items:center;justify-content:center;color:#003A5E;font-size:18px;flex:0 0 38px}
+    .includesOverview__item1 b{display:block;font-size:13.5px;color:#0f172a;font-weight:800;margin-bottom:3px}
+    .includesOverview__item1 span{font-size:12.5px;color:#475569;line-height:1.5}
+    .desktopStickyBar1{position:fixed;left:0;right:0;top:0;z-index:55;background:#fff;border-bottom:1px solid #e9eef3;transform:translateY(-100%);transition:transform .28s ease;box-shadow:0 8px 24px rgba(0,58,94,.08)}
+    .desktopStickyBar1.is-visible1{transform:translateY(0)}
+    .desktopStickyBar__inner1{max-width:1260px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 20px}
+    .desktopStickyBar__title1{font-weight:700;color:var(--brand-navy);font-size:15px}
+    .desktopStickyBar__price1{font-weight:800;color:var(--brand-navy);font-size:16px;display:flex;gap:8px;align-items:center}
+    .desktopStickyBar__price1 del{color:#9aa8b5;font-weight:500;font-size:14px}
+    .desktopStickyBar__cta1{background:var(--brand-orange);color:var(--brand-navy);font-weight:800;padding:10px 22px;border-radius:10px;text-decoration:none;display:inline-flex;gap:6px;align-items:center}
+    .scheduleGrid1{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    @media(max-width:768px){.scheduleGrid1{grid-template-columns:1fr}}
+    .scheduleItem1{background:#fff;border:1px solid #eef2f7;border-radius:12px;padding:14px}
+    .scheduleItem__week1{font-size:11px;font-weight:800;color:#fff;background:#003A5E;border-radius:999px;padding:3px 8px;display:inline-block;margin-bottom:8px}
+    .scheduleItem__title1{font-weight:800;color:#0f172a;font-size:13.5px;display:flex;gap:6px;align-items:center;margin-bottom:4px}
+    .scheduleItem__meta1{font-size:11.5px;color:#64748b}
+    .freeTestCard1{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #eef2f7;border-radius:12px;padding:14px 16px;margin-bottom:4px;flex-wrap:nowrap}
+    .freeTestCard__icon1{width:40px;height:40px;border-radius:10px;background:#e3f2fd;color:#1565c0;display:inline-flex;align-items:center;justify-content:center;font-size:18px;flex:0 0 40px}
+    .freeTestCard__body1{flex:1;min-width:0}
+    .freeTestCard1 b{display:block;font-size:13.5px;color:#0f172a}
+    .freeTestCard1 span{font-size:11.5px;color:#64748b}
+    .freeTestCard__btn1{margin-right:auto;background:#003A5E;color:#fff;font-size:11px;font-weight:700;padding:7px 12px;border-radius:8px;text-decoration:none;white-space:nowrap;flex:0 0 auto;align-self:center}
+    @media(max-width:767.98px){
+      .freeTestCard1{
+        display:grid;
+        grid-template-columns:40px 1fr;
+        gap:10px 12px;
+        align-items:center;
+      }
+      .freeTestCard__icon1{grid-column:1;grid-row:1}
+      .freeTestCard__body1{grid-column:2;grid-row:1;min-width:0}
+      .freeTestCard__btn1{
+        grid-column:1 / -1;
+        grid-row:2;
+        width:100%;
+        margin:0;
+        text-align:center;
+        justify-content:center;
+        display:inline-flex;
+        align-items:center;
+        padding:11px 14px;
+        font-size:12.5px;
+        border-radius:10px;
+      }
+    }
+
+    /* ملفات مجانية — نفس أسلوب freeTestCard مع تمييز PDF */
+    .freeFileCard1{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #eef2f7;border-radius:12px;padding:14px 16px;margin-bottom:4px;flex-wrap:nowrap;transition:border-color .15s ease}
+    .freeFileCard1:hover{border-color:#d0dbe8}
+    .freeFileCard__icon1{width:44px;height:44px;border-radius:11px;background:#fef2f2;color:#dc2626;display:inline-flex;align-items:center;justify-content:center;font-size:20px;flex:0 0 44px;border:1px solid #fecaca}
+    .freeFileCard__body1{flex:1;min-width:0}
+    .freeFileCard__body1 b{display:block;font-size:13.5px;color:#0f172a;font-weight:800;margin-bottom:2px}
+    .freeFileCard__body1 span{font-size:11.5px;color:#64748b;line-height:1.5}
+    .freeFileCard__meta1{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+    .freeFileCard__meta1 em{font-style:normal;font-size:10.5px;font-weight:700;background:#f8fafc;border:1px solid #eef2f7;color:#475569;padding:3px 8px;border-radius:999px;display:inline-flex;align-items:center;gap:4px}
+    .freeFileCard__btn1{margin-right:auto;background:#003A5E;color:#fff;font-size:12px;font-weight:800;padding:9px 14px;border-radius:10px;text-decoration:none;white-space:nowrap;flex:0 0 auto;align-self:center;display:inline-flex;align-items:center;gap:6px;transition:all .2s ease}
+    .freeFileCard__btn1:hover{background:#ff9900;color:#003A5E}
+    @media(max-width:767.98px){
+      .freeFileCard1{display:grid;grid-template-columns:44px 1fr;gap:10px 12px;align-items:center}
+      .freeFileCard__icon1{grid-column:1;grid-row:1}
+      .freeFileCard__body1{grid-column:2;grid-row:1;min-width:0}
+      .freeFileCard__btn1{grid-column:1 / -1;grid-row:2;width:100%;margin:0;justify-content:center;padding:12px 14px;font-size:13px;border-radius:10px}
+    }
+
+    /* جروب تليجرام احترافي */
+    .telegramGroupCard1{
+      background:linear-gradient(180deg,#fff 0%, #f0f9ff 100%);
+      border:1px solid #bae6fd;
+      border-radius:16px;
+      overflow:hidden;
+      position:relative;
+    }
+    .telegramGroupCard__top1{
+      display:flex;align-items:center;gap:14px;padding:18px 18px 14px;
+      background:linear-gradient(135deg,#0088cc 0%, #005f99 100%);
+      color:#fff;
+    }
+    .telegramGroupCard__logo1{
+      width:56px;height:56px;border-radius:16px;background:rgba(255,255,255,.18);
+      border:1px solid rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center;
+      font-size:28px;flex:0 0 56px;backdrop-filter:blur(4px);
+    }
+    .telegramGroupCard__title1{font-weight:900;font-size:16px;margin:0 0 4px;letter-spacing:-.2px}
+    .telegramGroupCard__sub1{font-size:12.5px;opacity:.9;font-weight:600;margin:0}
+    .telegramGroupCard__body1{padding:16px 18px 18px}
+    .telegramGroupCard__desc1{font-size:13px;color:#334155;line-height:1.75;margin:0 0 14px}
+    .telegramGroupCard__features1{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px}
+    @media(max-width:575.98px){.telegramGroupCard__features1{grid-template-columns:1fr}}
+    .telegramGroupCard__feat1{
+      display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #e0f2fe;
+      border-radius:10px;padding:10px 12px;font-size:12px;font-weight:700;color:#0f172a;
+    }
+    .telegramGroupCard__feat1 i{color:#0088cc;font-size:15px;flex:0 0 auto}
+    .telegramGroupCard__cta1{
+      display:flex;align-items:center;justify-content:center;gap:10px;width:100%;
+      background:linear-gradient(180deg,#2AABEE 0%, #0088cc 100%);
+      color:#fff;font-weight:900;font-size:14.5px;padding:14px 18px;border-radius:12px;
+      text-decoration:none;border:1px solid #0077b5;
+      box-shadow:0 8px 20px rgba(0,136,204,.28);transition:all .22s ease;
+    }
+    .telegramGroupCard__cta1:hover{transform:translateY(-1px);box-shadow:0 12px 28px rgba(0,136,204,.36);color:#fff}
+    .telegramGroupCard__note1{text-align:center;margin-top:10px;font-size:11.5px;color:#64748b;font-weight:600}
+
+    /* سعر أكبر في السايدبار */
+    .boxBuy1 .priceCurrent1{font-size:28px!important;font-weight:900;color:#ff9900;line-height:1.1}
+    .boxBuy1 .priceOld1{font-size:14px;color:#8a9bb0;text-decoration:line-through}
+    .boxBuy1 .priceSave1{font-size:12px;color:#2e7d32;font-weight:700}
+
+    /* ملاحظة الوصول الخضراء — متجاوبة */
+    .accessNotePro1{
+      margin-top:12px;
+      background:linear-gradient(180deg,#f0fdf4 0%, #ecfdf5 100%);
+      border:1px solid #bbf7d0;
+      border-radius:12px;
+      padding:12px 14px;
+      display:flex;
+      align-items:flex-start;
+      gap:12px;
+      color:#166534;
+    }
+    .accessNotePro__icon1{
+      width:36px;height:36px;flex:0 0 36px;
+      border-radius:10px;
+      background:#dcfce7;
+      border:1px solid #bbf7d0;
+      color:#16a34a;
+      display:inline-flex;align-items:center;justify-content:center;
+      font-size:16px;
+    }
+    .accessNotePro__text1{
+      display:flex;flex-direction:column;gap:3px;min-width:0;flex:1;
+    }
+    .accessNotePro__main1{
+      font-size:13px;font-weight:800;color:#14532d;line-height:1.4;
+    }
+    .accessNotePro__sub1{
+      font-size:12px;font-weight:600;color:#166534;line-height:1.55;
+    }
+    .accessNotePro__sub1 b{font-weight:900;color:#0f3d1f}
+    @media(max-width:575.98px){
+      .accessNotePro1{padding:12px;gap:10px}
+      .accessNotePro__icon1{width:34px;height:34px;flex:0 0 34px;font-size:15px}
+      .accessNotePro__main1{font-size:12.5px}
+      .accessNotePro__sub1{font-size:11.5px}
+    }
+  </style>
+</head>
+<body>
+<div class="coursePg1" style="padding-top: 70px; padding-bottom: 70px;">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-8 contentCour1">
+        <div class="breadcrumbPro1" aria-label="breadcrumb" role="navigation">
+          <ol class="breadcrumb mb-2" id="breadcrumbList1"></ol>
+        </div>
+        <div class="courseTitle1">
+          <span class="badge bg-light text-dark border mb-2" id="courseBadge1" style="font-weight:700;padding:6px 12px;border-radius:999px;font-size:12px"><i class="bi bi-patch-check-fill" style="color:#003A5E"></i> <span id="courseBadgeText1"></span></span>
+          <h2 id="courseTitleText1"></h2>
+          <div class="courseMetaPro1" id="courseMetaPro1" style="display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;margin:16px 0 8px 0;padding:0;background:transparent;border:none"></div>
+        </div>
+        <div class="youtube-container1" id="courseYoutube1" data-videoid="" style="margin-top: 30px !important;" role="button" tabindex="0" aria-label="تشغيل الفيديو">
+          <div class="youtube-thumbnail1"></div>
+          <div class="play-button1" aria-hidden="true"></div>
+        </div>
+        <div class="dualCtaSection1" style="margin-top: 30px !important; margin-bottom: 30px !important;">
+          <div class="dualCta1">
+            <a href="#buyBox1" class="btnPro1 btnPro-primary1" id="btnSubscribe1"><i class="bi bi-bag-check-fill"></i> <span id="ctaPrimaryLabel1">اشترك برايفت</span> - <span id="ctaPrice1">1299</span> ر.س</a>
+            <a href="#nav-curriculum1" id="btnShowCurriculum1" class="btnPro1 btnPro-secondary1"><i class="bi bi-collection-play-fill"></i> <span id="ctaSecondaryLabel1">استعرض محتوى الدورة</span></a>
+          </div>
+          <div class="text-right mt-2" id="securePayNote1" style="font-size:11px;color:#6b7a8a;font-weight:600"><i class="bi bi-lock-fill"></i> <span id="securePayNoteText1"></span></div>
+        </div>
+         <hr style="color: #acacac;">
+              <div class="alertMessage1">
+                <div class="row align-items-center">
+                  <div class="col-md-2 d-none d-lg-block">
+                    <div class="iconAlert1" style="width: 100%; text-align: center; border-left: 1px solid rgb(103, 103, 1,0.15); line-height: 36px;">
+                      <img src="emergency.png" alt="" class="img-fluid" width="34" height="34">
+                    </div>
+                  </div>
+                  <div class="col-md-10">
+                    <h5 id="preAlertTitle1"></h5>
+                    <ul id="preAlertList1" style="margin-bottom: 0px; margin-top: 6px; display:grid; gap:4px;"></ul>
+                  </div>
+                </div>
+              </div>
+              <div class="tabbyAlert1 d-lg-none" data-bs-toggle="modal" data-bs-target="#tabbyModal1" title="اضغط لمعرفة شروط التقسيط" style="margin-top:14px">
+                <div class="tabbyAlert__top1">
+                  <span class="tabbyAlert__logo1"><img src="tabby_logo_transparent copy.webp" alt="tabby"></span>
+                  <span class="tabbyAlert__title1">ادفع بالتقسيط مع تابي</span>
+                  <span class="tabbyAlert__badge1">اضغط هنا</span>
+                </div>
+              </div>
+              <div class="tamaraAlert1 d-lg-none" data-bs-toggle="modal" data-bs-target="#tamaraModal1" title="اضغط لمعرفة شروط التقسيط مع تمارا" style="margin-top:10px">
+                <div class="tamaraAlert__top1">
+                  <span class="tamaraAlert__logo1">تمارا</span>
+                  <span class="tamaraAlert__title1">ادفع بالتقسيط مع تمارا</span>
+                  <span class="tamaraAlert__badge1">اضغط هنا</span>
+                </div>
+              </div>
+
+        <div class="contenty1" style="margin-top: 60px;">
+          <div class="tabsProNav1" id="tabsProNav1" role="navigation">
+            <div class="nav nav-tabs" id="nav-tab1" role="tablist"></div>
+          </div>
+          <div class="pt-1" id="nav-tabContent1">
+
+            <div class="contentSection1" id="nav-overview1">
+              <div class="sectionBadge1" id="overviewSectionBadge1"><i class="bi bi-eye"></i> <span></span></div>
+
+              <div class="privateIntroBox1">
+                <h4 id="overviewIntroTitle1"><i class="bi bi-stars"></i> <span></span></h4>
+                <p id="overviewIntroP1"></p>
+                <p id="overviewIntroP2"></p>
+                
+                <div style="background:#fff;border:1px solid #eef2f7;border-radius:12px;padding:14px;margin-top:12px">
+                  <b id="overviewFeaturesTitle1" style="font-size:13.5px;color:#0f172a;display:flex;align-items:center;gap:8px;margin-bottom:10px"><i class="bi bi-gift-fill" style="color:#ff9900"></i> <span></span></b>
+                  <div class="privateFeaturesGrid1" id="privateFeaturesGrid1"></div>
+                  <div class="accessNotePro1">
+                    <div class="accessNotePro__icon1"><i class="bi bi-stopwatch-fill"></i></div>
+                    <div class="accessNotePro__text1">
+                      <span class="accessNotePro__main1" id="accessMain1"></span>
+                      <span class="accessNotePro__sub1" id="accessSub1"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="privateIntroBox1" style="margin-top:16px;background:#fff">
+                <h4 id="overviewAudienceTitle1"><i class="bi bi-people-fill"></i> <span></span></h4>
+                <div class="privateAudienceGrid1" id="privateAudienceGrid1"></div>
+                <div id="overviewAudienceNote1" style="margin-top:12px;background:#fff7ed;border:1px solid #fed7aa;border-radius:10px;padding:10px 12px;font-size:12px;color:#9a3412"></div>
+              </div>
+
+              <div class="privateIntroBox1" style="margin-top:16px">
+                <h4 id="overviewPillarsTitle1"><i class="bi bi-layers-fill"></i> <span></span></h4>
+                <div class="privatePillarsGrid1" id="privatePillarsGrid1"></div>
+
+                <div class="whyPrivateBox1">
+                  <b id="overviewWhyTitle1" style="font-size:13px;color:#0f172a;display:flex;gap:6px;margin-bottom:8px"><i class="bi bi-patch-check-fill" style="color:#003A5E"></i> <span></span></b>
+                  <ul id="whyPrivateList1"></ul>
+                </div>
+              </div>
+
+              <div class="suitableFor1" id="suitableFor1" style="margin-top:20px">
+                <h4 id="suitableTitle1"><i class="bi bi-check2-square" style="color:#ff9900"></i> <span></span></h4>
+                <p class="suitableIntro1" id="suitableIntro1"></p>
+                <div class="suitableGrid1">
+                  <div class="suitableBlock1 suitableBlock--yes1">
+                    <div class="suitableBlock__head1" id="suitableYesHead1"><i class="bi bi-check-circle-fill"></i> <span></span></div>
+                    <ul id="suitableYes1"></ul>
+                  </div>
+                  <div class="suitableBlock1 suitableBlock--no1">
+                    <div class="suitableBlock__head1" id="suitableNoHead1"><i class="bi bi-dash-circle"></i> <span></span></div>
+                    <ul id="suitableNo1"></ul>
+                  </div>
+                </div>
+              </div>
+
+              <div class="courseExplainBox1" style="margin-top:20px;background:#fbfcfe;border:1px solid #eef2f7;border-radius:16px;padding:20px">
+                <h4 id="includesOverviewTitle1" style="font-weight:800;color:#003A5E;font-size:15px;margin-bottom:8px"><i class="bi bi-journal-text" style="color:#003A5E"></i> <span></span></h4>
+                <div class="includesOverview__grid1" id="includesOverviewGrid1"></div>
+              </div>
+            </div>
+
+            <div class="contentSection1" id="nav-curriculum1">
+              <div class="sectionBadge1" id="curriculumSectionBadge1"><i class="bi bi-collection-play"></i> <span></span></div>
+              <div class="contentPro1" id="courseContentSection1">
+                <div class="contentPro__header1"><div class="contentPro__title1" id="curriculumSectionTitle1"><i class="bi bi-journal-richtext"></i> <span></span></div><div class="contentPro__meta1" id="curriculumMeta1"></div></div>
+                <div class="accordion accordionPro1" id="courseAccordion1" style="padding:14px;background:#fff"></div>
+              </div>
+            </div>
+
+            <div class="contentSection1" id="nav-instructor1">
+              <div class="sectionBadge1" id="instructorSectionBadge1"><i class="bi bi-person-badge"></i> <span></span></div>
+              <div class="instructorPro1" style="margin-top:0">
+                <div class="instructorPro__cover1">
+                  <div class="instructorPro__coverPattern1"></div>
+                  <canvas class="instructorPro__coverCanvas1" id="instructorCoverCanvas1"></canvas>
+                </div>
+                <div class="instructorPro__body1">
+                  <div class="instructorPro__headerTop1">
+                    <div class="instructorPro__mainInfo1">
+                      <div class="instructorPro__logoBox1" id="mainInstructorAvatar1"></div>
+                      <div class="instructorPro__mainText1">
+                        <h5 id="instructorTeamTitle1">فريق ستيب البرايفت</h5>
+                        <p id="instructorTeamSubtitle1">مدرّس خاص يتابعك وحدك • خطة فردية 100% • متابعة 24 ساعة</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="instructorPro__bioNew1" id="instructorBio1"></div>
+                  <div class="instructorTeamGrid1" id="instructorTeamGrid1"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="contentSection1" id="nav-schedule1">
+              <div class="sectionBadge1" id="scheduleSectionBadge1"><i class="bi bi-calendar-week"></i> <span></span></div>
+              <div class="contentPro1" style="margin-top:0">
+                <div class="contentPro__header1"><div class="contentPro__title1" id="scheduleSectionTitle1"><i class="bi bi-calendar-week"></i> <span></span></div><div class="contentPro__meta1" id="scheduleMeta1"></div></div>
+                <div style="padding:18px">
+                  <div class="scheduleGrid1" id="scheduleGrid1"></div>
+                  <div id="scheduleNote1" style="margin-top:14px;background:#f8fafc;border:1px dashed #e2e8f0;border-radius:10px;padding:10px 12px;font-size:12px;color:#475569;display:flex;gap:8px"><i class="bi bi-info-circle"></i><span></span></div>
+                  <a href="#" class="btnDownloadSchedule1" id="btnDownloadSchedule1"><i class="bi bi-file-earmark-pdf-fill"></i> <span id="scheduleDownloadLabel1"></span> <i class="bi bi-download"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contentSection1" id="nav-freeFiles1">
+              <div class="sectionBadge1" id="freeFilesSectionBadge1"><i class="bi bi-file-earmark-pdf"></i> <span></span></div>
+              <div class="contentPro1" style="margin-top:0">
+                <div class="contentPro__header1">
+                  <div class="contentPro__title1" id="freeFilesSectionTitle1"><i class="bi bi-file-earmark-pdf"></i> <span></span></div>
+                  <div class="contentPro__meta1"><span id="freeFilesCountBadge1"><i class="bi bi-download"></i> ملفات جاهزة</span></div>
+                </div>
+                <div style="padding:14px;display:grid;gap:10px" id="freeFilesList1"></div>
+                <div style="padding:0 14px 14px">
+                  <div id="freeFilesNote1" style="background:#f8fafc;border:1px dashed #e2e8f0;border-radius:10px;padding:10px 12px;font-size:12px;color:#475569;display:flex;gap:8px">
+                    <i class="bi bi-info-circle"></i>
+                    <span></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="contentSection1" id="nav-groups1">
+              <div class="sectionBadge1" id="groupsSectionBadge1"><i class="bi bi-telegram"></i> <span></span></div>
+              <div class="contentPro1" style="margin-top:0">
+                <div class="contentPro__header1">
+                  <div class="contentPro__title1" id="groupsSectionTitle1"><i class="bi bi-people-fill"></i> <span></span></div>
+                  <div class="contentPro__meta1"><span id="groupsSectionMeta1"><i class="bi bi-shield-check"></i> <span></span></span></div>
+                </div>
+                <div style="padding:18px" id="courseGroupsList1"></div>
+              </div>
+            </div>
+
+            <div class="contentSection1" id="nav-freeTests1">
+              <div class="sectionBadge1" id="freeTestsSectionBadge1"><i class="bi bi-file-earmark-check"></i> <span></span></div>
+              <div class="contentPro1" style="margin-top:0">
+                <div class="contentPro__header1"><div class="contentPro__title1" id="freeTestsSectionTitle1"><i class="bi bi-file-earmark-check"></i> <span></span></div><div class="contentPro__meta1"><span id="freeTestsMeta1"></span></div></div>
+                <div style="padding:14px;display:grid;gap:10px" id="freeTestsList1"></div>
+              </div>
+            </div>
+
+            <div class="contentSection1" id="nav-results1">
+              <div class="sectionBadge1" id="resultsSectionBadge1"><i class="bi bi-trophy"></i> <span></span></div>
+              <div style="margin-top:0">
+                <div class="resultsHeaderPro1">
+                  <div class="resultsHeaderPro__inner1">
+                    <div class="resultsHeaderPro__left1">
+                      <div class="resultsHeaderPro__icon1"><i class="bi bi-graph-up-arrow"></i></div>
+                      <div style="flex:1">
+                        <div class="resultsHeaderPro__titleRow1">
+                          <h5 id="resultsTitle1"></h5>
+                          <span class="resultsHeaderPro__growth1" id="resultsGrowth1"><i class="bi bi-arrow-up-short"></i> <span></span></span>
+                        </div>
+                        <p class="resultsHeaderPro__sub1" id="resultsSub1"></p>
+                      </div>
+                    </div>
+                    <div class="resultsHeaderPro__stats1">
+                      <div class="resultsHeaderPro__stat1">
+                        <div class="resultsHeaderPro__statIcon1"><i class="bi bi-bar-chart-line"></i></div>
+                        <div><b id="avgScore1">85+</b><small id="avgScoreLabel1">متوسط الدرجات</small></div>
+                      </div>
+                      <div class="resultsHeaderPro__stat1">
+                        <div class="resultsHeaderPro__statIcon1"><i class="bi bi-people"></i></div>
+                        <div><b id="successStories1">1,240</b><small id="successStoriesLabel1">قصة نجاح</small></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="reviewsCarouselWrap1">
+                  <div id="reviewsCarousel1" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000" data-bs-touch="true">
+                    <div class="carousel-inner" id="reviewsInner1"></div>
+                  </div>
+                  <div class="reviewsCarouselNav1">
+                    <button class="carousel-control-prev" type="button" data-bs-target="#reviewsCarousel1" data-bs-slide="prev" aria-label="السابق"><i class="bi bi-chevron-right"></i></button>
+                    <div class="reviewsCarouselCounter1"><span id="reviewsCounterText1">1 / 4</span></div>
+                    <div class="reviewsCarouselDots1" id="reviewsIndicators1"></div>
+                    <button class="carousel-control-next" type="button" data-bs-target="#reviewsCarousel1" data-bs-slide="next" aria-label="التالي"><i class="bi bi-chevron-left"></i></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="contentSection1" id="nav-faq1">
+              <div class="sectionBadge1" id="faqSectionBadge1"><i class="bi bi-question-circle"></i> <span></span></div>
+              <div class="contentPro1" style="margin-top:0">
+                <div class="contentPro__header1"><div class="contentPro__title1" id="faqSectionTitle1"><i class="bi bi-question-circle"></i> <span></span></div></div>
+                <div class="accordion accordionPro1" id="faqAccordion1" style="padding:14px"></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <div class="col-lg-4 d-none d-lg-block sidebarWrapper1">
+        <div class="sidebarCourseImg1"><img src="دورة_ستيب_عايد_الاساسية.webp" alt="صورة الدورة" id="sidebarCourseImg1"></div>
+
+        <div class="boxBuyPlaceholder1" id="boxBuyPlaceholder1"></div>
+        <div class="boxBuy1 mt-3" id="buyBox1">
+          <div class="d-flex align-items-center justify-content-between mb-3">
+            <h6 class="m-0" id="buyBoxTitle1" style="font-weight:800;color:#003A5E"><i class="bi bi-mortarboard"></i> <span></span></h6>
+            <span class="badge" id="buyBoxBadge1" style="background:#fef2f2;color:#dc2626;border:1px solid #fecaca;font-weight:800"><i class="bi bi-lightning-fill"></i> <span></span></span>
+          </div>
+          <div style="display:flex;align-items:flex-end;justify-content:space-between;margin:12px 0 4px 0;padding:12px 0 8px 0;border-bottom:1px solid #f1f5f9">
+            <div>
+              <div class="priceOld1" id="sidebarOldPrice1">2000.00 ريال</div>
+              <div class="priceCurrent1" id="sidebarCurrentPrice1">1299.00 <small style="font-size:14px;font-weight:600;color:#5a6d80">ر.س</small></div>
+              <div class="priceSave1" id="sidebarSave1"><i class="bi bi-check-circle-fill"></i> وفرت 701 ر.س - 35%</div>
+            </div>
+            <div style="text-align:left"><span style="font-size:11px;color:#6b7a8a" id="durationSideLabel1">المدة</span><br><span style="font-weight:800;color:#0f172a;font-size:13px" id="sidebarDuration1">180 يوم وصول</span></div>
+          </div>
+          <div class="tabbyAlert1" data-bs-toggle="modal" data-bs-target="#tabbyModal1" title="اضغط لمعرفة شروط التقسيط" style="margin-top: 20px;">
+            <div class="tabbyAlert__top1"><span class="tabbyAlert__logo1"><img src="tabby_logo_transparent copy.webp" alt="tabby"></span><span class="tabbyAlert__title1">ادفع بالتقسيط مع تابي</span><span class="tabbyAlert__badge1">اضغط هنا</span></div>
+          </div>
+          <div class="tamaraAlert1" data-bs-toggle="modal" data-bs-target="#tamaraModal1" title="اضغط لمعرفة شروط التقسيط مع تمارا">
+            <div class="tamaraAlert__top1"><span class="tamaraAlert__logo1">تمارا</span><span class="tamaraAlert__title1">ادفع بالتقسيط مع تمارا</span><span class="tamaraAlert__badge1">اضغط هنا</span></div>
+          </div>
+          <a href="#" class="buyButton1 btn w-100" id="sidebarBuyBtn1" style="margin-top: 20px; background:linear-gradient(180deg,#ffb341 0%, #ff9900 100%);color:#003A5E;text-align:center;font-size:15px;font-weight:800;padding:14px;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:10px;border-radius:12px;border:1px solid #e68a00;box-shadow:none"><i class="bi bi-bag-check-fill"></i> <span id="buyBtnLabel1">احجز الآن</span> - <span id="sidebarBuyPrice1">1299</span> ر.س</a>
+          <div class="text-center mt-2" id="securePayNoteSide1" style="font-size:11px;color:#6b7a8a;font-weight:600"><i class="bi bi-lock-fill"></i> <span></span></div>
+        </div>
+
+        <div class="includesPro1" id="includesProSide1">
+          <div class="includesPro__head1"><b id="includesSideTitle1"><i class="bi bi-grid-3x3-gap"></i> <span></span></b><span id="includesDurationBadge1">6 أشهر</span></div>
+          <div class="includesPro__grid1" id="includesProGrid1"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="mobileBuyBar1 d-lg-none">
+  <div class="mobileBuyBar__top1">
+    <div class="mobileBuyBar__price1">
+      <span class="mobileBuyBar__current1" id="mobileCurrentPrice1">1299.00 <small>ر.س</small></span>
+      <span class="mobileBuyBar__old1" id="mobileOldPrice1">2000 ر.س</span>
+    </div>
+    <span class="mobileBuyBar__badge1" id="mobileSaveBadge1"><i class="bi bi-tag-fill"></i> <span></span></span>
+  </div>
+  <div class="mobileBuyBar__actions1">
+    <button type="button" class="mobileBuyBar__btn1 mobileBuyBar__btn--tabby1" data-bs-toggle="modal" data-bs-target="#tabbyModal1" title="التقسيط مع تابي">
+      <span class="mbLogo1"><img src="tabby_logo_transparent copy.webp" alt="تابي"></span>
+      قسط بـ تابي
+    </button>
+    <button type="button" class="mobileBuyBar__btn1 mobileBuyBar__btn--tamara1" data-bs-toggle="modal" data-bs-target="#tamaraModal1" title="التقسيط مع تمارا">
+      <span class="mbLogo1" aria-hidden="true"><span>تمارا</span></span>
+      قسط بـ تمارا
+    </button>
+    <a href="#buyBox1" class="mobileBuyBar__btn1 mobileBuyBar__btn--cta1">
+      <i class="bi bi-bag-check-fill"></i> اشترك الآن
+    </a>
+  </div>
+</div>
+
+<div class="desktopStickyBar1 d-none d-lg-block" id="desktopStickyBar1">
+  <div class="desktopStickyBar__inner1"><span class="desktopStickyBar__title1" id="stickyTitle1"></span><span class="desktopStickyBar__price1"><del id="stickyOldPrice1">2000.00 ر.س</del><span style="color:#ff9900" id="stickyCurrentPrice1">1299.00 ر.س</span> <span id="installmentsLabel1" style="font-size:11px;background:#f3e8ff;color:#6b21a8;border:1px solid #e9d5ff;padding:3px 8px;border-radius:999px"><i class="bi bi-credit-card"></i> <span></span></span></span><a href="#buyBox1" class="desktopStickyBar__cta1" id="stickyCta1"><i class="bi bi-bag-check-fill"></i> <span></span></a></div>
+</div>
+
+<div class="modal fade" id="tabbyModal1" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content" style="border-radius:18px;overflow:hidden;border:none">
+      <div class="modal-header" style="background:#f1f5f9;border-bottom:1px solid #e2e8f0">
+        <h5 class="modal-title" style="font-weight:800;color:#334155;font-size:15px;display:flex;align-items:center;gap:10px"><span class="tabbyAlert__logo1" style="width:52px;height:32px"><img src="tabby_logo_transparent copy.webp" alt="tabby"></span> ادفع بالتقسيط مع تابي</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body modal-body-scroll1" style="background:#f8fafc">
+        <div style="background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:14px;margin-bottom:14px">
+          <b style="color:#334155;font-size:14px;display:block;margin-bottom:4px">لماذا تختار تابي؟</b>
+          <div style="font-size:12.5px;color:#64748b;line-height:1.7">تقسيط سهل ومرن، ومرخّص من البنك المركزي السعودي — تفعيل فوري للدورة بعد إتمام الدفع.</div>
+        </div>
+        <div style="margin-bottom:12px">
+          <b style="font-size:13.5px;color:#0f172a;display:flex;align-items:center;gap:8px;margin-bottom:10px"><i class="bi bi-list-ol" style="color:#64748b"></i> خطوات التقسيط مع تابي</b>
+          <div style="display:grid;gap:10px">
+            <div style="background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px 14px;display:flex;gap:12px;align-items:flex-start">
+              <span style="width:28px;height:28px;border-radius:8px;background:#e2e8f0;color:#475569;font-weight:900;font-size:13px;display:inline-flex;align-items:center;justify-content:center;flex:0 0 28px">1</span>
+              <div><b style="font-size:13px;color:#0f172a;display:block;margin-bottom:2px">اختر تابي عند الدفع</b><span style="font-size:12px;color:#64748b;line-height:1.5">من صفحة الدفع اختر تابي كطريقة تقسيط ميسّرة.</span></div>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px 14px;display:flex;gap:12px;align-items:flex-start">
+              <span style="width:28px;height:28px;border-radius:8px;background:#e2e8f0;color:#475569;font-weight:900;font-size:13px;display:inline-flex;align-items:center;justify-content:center;flex:0 0 28px">2</span>
+              <div><b style="font-size:13px;color:#0f172a;display:block;margin-bottom:2px">أكمل بياناتك وادفع الدفعة الأولى</b><span style="font-size:12px;color:#64748b;line-height:1.5">سجّل برقم جوالك وأكمل التحقق، ثم ادفع أول قسط فوراً.</span></div>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px 14px;display:flex;gap:12px;align-items:flex-start">
+              <span style="width:28px;height:28px;border-radius:8px;background:#e2e8f0;color:#475569;font-weight:900;font-size:13px;display:inline-flex;align-items:center;justify-content:center;flex:0 0 28px">3</span>
+              <div><b style="font-size:13px;color:#0f172a;display:block;margin-bottom:2px">تفعيل فوري ومتابعة باقي الأقساط</b><span style="font-size:12px;color:#64748b;line-height:1.5">يتم تفعيل البرايفت فوراً، وتتابع بقية الأقساط عبر تطبيق تابي بسهولة.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer-fixed1" style="background:#f8fafc;border-top:1px solid #e2e8f0">
+        <a href="https://wa.me/966920019606?text=السلام عليكم انا قادم من الموقع من دورة [اكتب اسم الدورة هنا ] واريد التقسيط عن طريق تابي" target="_blank" class="btnWhatsSupport1"><i class="bi bi-whatsapp" style="font-size:18px"></i> تواصل مع الدعم للتقسيط</a>
+        <div style="text-align:center;margin-top:10px;font-size:11px;color:#94a3b8"><i class="bi bi-lock-fill"></i> دفع آمن 100% • تفعيل فوري • مدرس خاص لك</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="tamaraModal1" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content" style="border-radius:18px;overflow:hidden;border:none">
+      <div class="modal-header" style="background:#f1f5f9;border-bottom:1px solid #e2e8f0">
+        <h5 class="modal-title" style="font-weight:800;color:#334155;font-size:15px;display:flex;align-items:center;gap:10px"><span class="tamaraAlert__logo1" style="width:52px;height:32px;font-size:12px">تمارا</span> ادفع بالتقسيط مع تمارا</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body modal-body-scroll1" style="background:#f8fafc">
+        <div style="background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:14px;margin-bottom:14px">
+          <b style="color:#334155;font-size:14px;display:block;margin-bottom:4px">لماذا تختار تمارا؟</b>
+          <div style="font-size:12.5px;color:#64748b;line-height:1.7">تقسيط مرن وسهل الاستخدام — ادفع الآن على دفعات واستمتع بالدورة فوراً.</div>
+        </div>
+        <div style="margin-bottom:12px">
+          <b style="font-size:13.5px;color:#0f172a;display:flex;align-items:center;gap:8px;margin-bottom:10px"><i class="bi bi-list-ol" style="color:#64748b"></i> خطوات التقسيط مع تمارا</b>
+          <div style="display:grid;gap:10px">
+            <div style="background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px 14px;display:flex;gap:12px;align-items:flex-start">
+              <span style="width:28px;height:28px;border-radius:8px;background:#e2e8f0;color:#475569;font-weight:900;font-size:13px;display:inline-flex;align-items:center;justify-content:center;flex:0 0 28px">1</span>
+              <div><b style="font-size:13px;color:#0f172a;display:block;margin-bottom:2px">اختر تمارا عند الدفع</b><span style="font-size:12px;color:#64748b;line-height:1.5">من صفحة إتمام الطلب اختر تمارا كطريقة الدفع بالتقسيط.</span></div>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px 14px;display:flex;gap:12px;align-items:flex-start">
+              <span style="width:28px;height:28px;border-radius:8px;background:#e2e8f0;color:#475569;font-weight:900;font-size:13px;display:inline-flex;align-items:center;justify-content:center;flex:0 0 28px">2</span>
+              <div><b style="font-size:13px;color:#0f172a;display:block;margin-bottom:2px">سجّل وادفع الدفعة الأولى</b><span style="font-size:12px;color:#64748b;line-height:1.5">برقم جوالك وتحقق الهوية عند الحاجة، ثم ادفع أول قسط فوراً.</span></div>
+            </div>
+            <div style="background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px 14px;display:flex;gap:12px;align-items:flex-start">
+              <span style="width:28px;height:28px;border-radius:8px;background:#e2e8f0;color:#475569;font-weight:900;font-size:13px;display:inline-flex;align-items:center;justify-content:center;flex:0 0 28px">3</span>
+              <div><b style="font-size:13px;color:#0f172a;display:block;margin-bottom:2px">استمتع بالدورة وتابع الأقساط</b><span style="font-size:12px;color:#64748b;line-height:1.5">تفعيل فوري للبرايفت، وتتابع بقية الدفعات عبر تطبيق تمارا بسهولة.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer-fixed1" style="background:#f8fafc;border-top:1px solid #e2e8f0">
+        <a href="https://wa.me/966920019606?text=السلام عليكم انا قادم من الموقع من دورة [اكتب اسم الدورة هنا ] واريد التقسيط عن طريق تمارا" target="_blank" class="btnWhatsSupport1"><i class="bi bi-whatsapp" style="font-size:18px"></i> تواصل مع الدعم للتقسيط</a>
+        <div style="text-align:center;margin-top:10px;font-size:11px;color:#94a3b8"><i class="bi bi-lock-fill"></i> دفع آمن 100% • تفعيل فوري • مدرس خاص لك</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+/* ============================================
+   بيانات الموقع كلها هنا — سهلة التعديل
+   ============================================ */
+const COURSE_DATA = {
+  title: "ستيب الأساسية – ديسمبر 2026",
+  badge: "الدورة رقم 1 في المملكة للتدريب على ستيب",
+  videoId: "FcZtUX2f0Qo",
+  price: 399,
+  oldPrice: 479,
+  currency: "ر.س",
+  durationDays: 120,
+  durationLabel: "120 يوم وصول",
+  language: "العربية",
+  studentsCount: "88,195",
+  rating: "5.0",
+  reviewsCount: "",
+  instructorsLabel: "د. عايد السطوحي",
+  avgScore: "5.0",
+  successStories: "88,195",
+  supportPhone: "920019606",
+  courseImage: "دورة_ستيب_عايد_الاساسية.webp",
+  stickyTitle: "ستيب الأساسية – ديسمبر 2026 - أكاديمية عايد",
+  installmentsLabel: "99.75 ر.س × 4",
+  securePayNote: "دفع أونلاين آمن 100% - تفعيل فوري للاشتراك",
+  securePayNoteSide: "دفع آمن 100% • تفعيل فوري • دعم فني 24 ساعة",
+  ctaPrimaryLabel: "اشترك الآن",
+  ctaSecondaryLabel: "استعرض محتوى الدورة",
+  buyBtnLabel: "اشترك الآن",
+  buyBoxTitle: "تفاصيل الاشتراك",
+  buyBoxBadge: "خصم خاص",
+  includesSideTitle: "الدورة تشتمل على",
+  includesDurationBadge: "4 أشهر",
+  durationSideLabel: "المدة",
+  mobileSaveBadge: "وفر 17% — 80 ريال",
+
+  breadcrumb: [
+    { label: "الرئيسية", href: "#", icon: "bi-house-door" },
+    { label: "دورة ستيب", href: "#" },
+    { label: "ستيب الأساسية – ديسمبر 2026", active: true }
+  ],
+
+  preAlert: {
+    title: "ارشادات قبل الاشتراك في الدورة:",
+    items: [
+      "يفضل ان يكون الاختبار بعد انتهاء فترة الشرح بفترة من اسبوعين لشهر.",
+      "يفضل لو مستواك اقل من مبتدأ ان تتواصل مع خدمة الدعم الفني على الرقم {phone} لتحديد مستواك."
+    ]
+  },
+
+  overview: {
+    sectionBadge: "نظرة عامة",
+    introTitle: "ما هي دورة اختبار ستيب من أكاديمية عايد؟",
+    introP1: "دورة اختبار ستيب من أكاديمية عايد تبدأ بـ<b>أسبوع تمهيدي</b>، ثم <b>3 أسابيع من المحاضرات المباشرة على Zoom</b> (15 محاضرة أساسية + محاضرات المراجعة). تغطي الدورة القواعد والقراءة والاستماع، مع موقع محاكٍ للاختبار وملف أهم 1300 كلمة. وتناسب كل من يريد الاستعداد لاختبار STEP (ستيب قياس) بمحتوى مبسّط وتكنيكات واضحة، بإشراف <b>د. عايد السطوحي</b>، مدرب ستيب منذ 2014.",
+    introP2Before: "يمكن الاطلاع أولًا على ",
+    levelTestText: "دليلك للستيب",
+    levelTestHref: "#",
+    introP2After: " لفهم آلية توزيع الدرجات وأقسام الاختبار قبل بدء التسجيل.",
+    featuresTitle: "مزايا دورة اختبار ستيب من أكاديمية عايد",
+    accessMain: "وصول لمدة 120 يومًا (4 شهور كاملة)",
+    accessSubPrefix: "لمراجعة المحاضرات والمواد على الموقع — سعر الدورة: ",
+    accessSubSuffix: " ريال فقط",
+    audienceTitle: "لمن تناسب دورة اختبار ستيب هذه؟",
+    audienceNote: "هناك اختبارات أخرى عند الاشتراك بالدورة لتقييم مستواك وتجهيزك للاختبار.",
+    pillarsTitle: "محاور الدورة التدريبية",
+    whyTitle: "نظام الدورة أثناء الشرح وبعد كل قسم",
+    suitableTitle: "هل الدورة مناسبة لك ولا لا؟",
+    suitableIntro: "قرارك في 30 ثانية — الدورة مصممة لك إذا كنت تريد التحضير لاختبار STEP عبر محاضرات لايف مع د. عايد السطوحي.",
+    suitableYesHead: "الدورة مناسبة لك إذا كنت:",
+    suitableNoHead: "قد لا تناسبك إذا كنت:",
+    includesTitle: "الدورة تشتمل على"
+  },
+
+  navTabs: [
+    { id: "nav-overview-tab1", target: "#nav-overview1", icon: "bi-eye", label: "نظرة عامة", active: true },
+    { id: "nav-curriculum-tab1", target: "#nav-curriculum1", icon: "bi-collection-play", label: "محتوى الدورة" },
+    { id: "nav-instructor-tab1", target: "#nav-instructor1", icon: "bi-person-badge", label: "نبذة عن المدرب" },
+    { id: "nav-schedule-tab1", target: "#nav-schedule1", icon: "bi-calendar-week", label: "جدول المحاضرات" },
+    { id: "nav-freeFiles-tab1", target: "#nav-freeFiles1", icon: "bi-file-earmark-pdf", label: "الملفات المجانية" },
+    { id: "nav-groups-tab1", target: "#nav-groups1", icon: "bi-telegram", label: "جروبات الدورة" },
+    { id: "nav-freeTests-tab1", target: "#nav-freeTests1", icon: "bi-file-earmark-check", label: "اختبارات الدورة" },
+    { id: "nav-results-tab1", target: "#nav-results1", icon: "bi-trophy", label: "آراء ونتائج الطلاب" },
+    { id: "nav-faq-tab1", target: "#nav-faq1", icon: "bi-question-circle", label: "الأسئلة الشائعة" }
+  ],
+
+  sectionLabels: {
+    curriculumBadge: "محتوى الدورة المفصل",
+    curriculumTitle: "محتوى الدورة المفصل",
+    instructorBadge: "نبذة عن المدرب",
+    scheduleBadge: "جدول المحاضرات المباشرة",
+    scheduleTitle: "جدول المحاضرات",
+    scheduleMeta: [
+      { icon: "bi-camera-video", text: "15 محاضرة أساسية + المراجعة على Zoom" },
+      { icon: "bi-clock", text: "من ساعة إلى ساعة ونصف" }
+    ],
+    scheduleNote: "بث مباشر على Zoom، وتُسجَّل كل محاضرة وتُرفع على حسابك في الموقع خلال ساعتين من البث.",
+    scheduleDownload: "حمّل جدول المحاضرات",
+    freeFilesBadge: "الملفات المجانية",
+    freeFilesTitle: "الحصول على الملف المجاني",
+    freeFilesNote: "قم بالضغط على الزر وملء البيانات، وسيتم الحصول على الملف مباشرة بعد الإرسال.",
+    groupsBadge: "جروبات الدورة",
+    groupsTitle: "جروب ستيب على تيليجرام",
+    groupsMeta: "أكاديمية عايد",
+    freeTestsBadge: "اختبارات الدورة",
+    freeTestsTitle: "اختبارات الدورة",
+    freeTestsMeta: "16 اختبار",
+    resultsBadge: "آراء ونتائج طلابنا",
+    resultsTitle: "آراء ونتائج طلابنا",
+    resultsGrowth: "الدورة رقم 1 في المملكة",
+    resultsSub: "آراء وتقييمات الطلاب المشتركين في الدورة",
+    avgScoreLabel: "تقييم الطلاب",
+    successStoriesLabel: "مشترك",
+    faqBadge: "الأسئلة الشائعة",
+    faqTitle: "الأسئلة الشائعة عن دورة اختبار ستيب"
+  },
+
+  meta: [
+    { icon: "bi-person-video3", text: "د. عايد السطوحي" },
+    { icon: "bi-people", text: "88,195 مشترك" },
+    { icon: "bi-star-fill", text: "5.0" },
+    { icon: "bi-translate", text: "العربية" },
+    { icon: "bi-clock-history", text: "120 يوم وصول" }
+  ],
+
+  features: [
+    { icon: "bi-camera-video", title: "محاضرات لايف على Zoom", desc: "أسبوع تمهيدي + 3 أسابيع: 15 محاضرة أساسية + محاضرات المراجعة" },
+    { icon: "bi-journal-check", title: "تغطية كاملة لأقسام الاختبار", desc: "ليسننق – قراءة – قرامر، مع ملفات شرح ونماذج محدثة وفق أحدث التعديلات" },
+    { icon: "bi-lightbulb", title: "تكنيكات واستراتيجيات", desc: "تساعدك في التعامل مع السؤال وضمان الدرجة" },
+    { icon: "bi-laptop", title: "موقع محاكٍ للاختبار", desc: "لتخوض تجربة الاختبار الفعلي قبل موعده" },
+    { icon: "bi-translate", title: "ملف أهم 1300 كلمة", desc: "للمساعدة في فهم قطع القراءة" },
+    { icon: "bi-capsule", title: "كبسولة إنقاذ", desc: "تلخص أهم نقاط المحتوى لتسهيل المراجعة" },
+    { icon: "bi-graph-up", title: "تقرير أسبوعي + خطط مذاكرة", desc: "تقرير بالنماذج المتكررة وخطط مذاكرة مناسبة حسب الوقت المتاح لك" },
+    { icon: "bi-headset", title: "مستشار تدريبي + دعم 24 ساعة", desc: "يساعدك في تحديد الخطة والموعد المناسبين للاختبار" }
+  ],
+
+  audience: [
+    { icon: "bi-mortarboard", title: "طلاب الثانوي", sub: "المتقدمون للالتحاق بالجامعة" },
+    { icon: "bi-book", title: "طلاب الجامعات", sub: "والدراسات العليا" },
+    { icon: "bi-briefcase", title: "الموظفون", sub: "الراغبون في الترقيات" },
+    { icon: "bi-airplane", title: "الراغبون في الابتعاث", sub: "الخارجي" }
+  ],
+
+  pillars: [
+    { num: 1, title: "قسم القواعد (Grammar)", desc: "شرح مبسط لأهم القواعد المتكررة في ستيب، مع تكنيكات واضحة وسهلة للتعامل مع أسئلة الاختبار وحلها، وملفات شرح ونماذج للتدريب والاستعداد، واختبارات محاكية على موقع الأكاديمية." },
+    { num: 2, title: "قسم القراءة (Reading)", desc: "استراتيجيات واضحة للتعامل مع طبيعة الأسئلة وفهم المغزى منها وكيفية حلها، مع تحليل أهم القطع المتكررة، وملفات شرح ونماذج للتدريب والاستعداد، واختبارات محاكية على موقع الأكاديمية." },
+    { num: 3, title: "قسم الاستماع (Listening)", desc: "تحليل أنواع الأسئلة وفهم المطلوب منها، واستراتيجيات مهمة للتعامل مع كل نوع وخاصة التهيئة الذهنية، مع ملفات شرح ونماذج للتدريب والاستعداد، واختبارات محاكية على موقع الأكاديمية." }
+  ],
+
+  whyPrivate: [
+    "يُرفع ملف خاص بالمحاضرات التمهيدية قبل البداية، يليه اختبار تحديد مستوى لمعرفة نقاط ضعفك والتركيز عليها",
+    "تُرفع ملفات الشرح والاستراتيجيات الخاصة بكل قسم قبل بدايته لتسهيل الطباعة والحفظ",
+    "اختبار محاكٍ بعد كل محاضرة أساسية لقياس مستواك",
+    "تُسجَّل جميع المحاضرات بعد البث المباشر وتُرفع على حسابك في الموقع خلال ساعتين",
+    "بعد كل قسم: ملفات النماذج الخاصة بالقسم بنسختين (محلولة وغير محلولة)",
+    "بعد كل قسم: محاضرات مسجلة تشرح كل نموذج بطريقة الحل السريع",
+    "بعد كل قسم: اختبار محاكٍ على كل نموذج لتتدرب على وقت الأسئلة، مع إمكانية تكرار الاختبار أكثر من مرة"
+  ],
+
+  suitableYes: [
+    "تريد الاستعداد لاختبار STEP بمحتوى مبسّط وتكنيكات واضحة.",
+    "تفضّل محاضرات لايف على Zoom مع تسجيل كل محاضرة للرجوع إليها.",
+    "تحتاج موقعًا محاكيًا للاختبار وملفات ونماذج محدثة للتدريب.",
+    "تريد مستشارًا تدريبيًا ودعمًا على مدار 24 ساعة لتحديد خطتك وموعد اختبارك."
+  ],
+
+  suitableNo: [
+    "تفضل مدرسًا خاصًا يتابعك وحدك — تتوفر لدى الأكاديمية دورة ستيب البرايفت.",
+    "تفضل المحاضرات المسجلة فقط بدل البث المباشر — تتوفر نسخة مسجلة من ستيب الأساسية."
+  ],
+
+  includesOverview: [
+    { icon: "bi-camera-video", title: "محاضرات لايف على Zoom", desc: "أسبوع تمهيدي + 3 أسابيع • من ساعة إلى ساعة ونصف" },
+    { icon: "bi-stopwatch", title: "وصول 120 يومًا (4 شهور)", desc: "لمراجعة المحاضرات والمواد على الموقع" },
+    { icon: "bi-journal-check", title: "1300 كلمة + كبسولة إنقاذ + محاكي", desc: "ملفات ونماذج محدثة + موقع محاكٍ للاختبار" },
+    { icon: "bi-cloud-arrow-up", title: "تسجيل كل محاضرة", desc: "تُرفع على حسابك في الموقع خلال ساعتين من البث" }
+  ],
+
+  includesSide: [
+    { icon: "bi-camera-video", small: "نوع الدورة", bold: "لايف على Zoom" },
+    { icon: "bi-collection-play", small: "المحاضرات", bold: "11 محاضرة" },
+    { icon: "bi-stopwatch", small: "مدة الاشتراك", bold: "120 يوم" },
+    { icon: "bi-translate", small: "اللغة", bold: "العربية" },
+    { icon: "bi-card-checklist", small: "الاختبارات", bold: "16 اختبار" },
+    { icon: "bi-paperclip", small: "الملفات", bold: "14 ملف" }
+  ],
+
+  curriculum: {
+    modulesCount: 5,
+    lessonsCount: 15,
+    hours: "15 – 22.5",
+    modules: [
+      {
+        id: "mod11",
+        iconType: "doc",
+        icon: "bi-flag",
+        title: "الأسبوع التمهيدي",
+        badge: "3 بنود",
+        open: true,
+        lessons: [
+          { icon: "bi-file-earmark-text", name: "ملف خاص بالمحاضرات التمهيدية يُرفع قبل البداية", meta: [] },
+          { icon: "bi-question-circle", name: "اختبار تحديد مستوى لمعرفة نقاط ضعفك والتركيز عليها", meta: [] },
+          { icon: "bi-file-earmark-text", name: "ملف أهم 1300 كلمة", meta: [] }
+        ]
+      },
+      {
+        id: "mod21",
+        iconType: "video",
+        icon: "bi-play-btn",
+        title: "قسم القواعد (Grammar)",
+        badge: "4 محاور",
+        open: false,
+        lessons: [
+          { icon: "bi-play-circle", name: "شرح مبسط لأهم القواعد المتكررة في ستيب", meta: [] },
+          { icon: "bi-lightbulb", name: "تكنيكات واضحة وسهلة للتعامل مع أسئلة الاختبار وحلها", meta: [] },
+          { icon: "bi-file-earmark-text", name: "ملفات شرح ونماذج للتدريب والاستعداد", meta: [] },
+          { icon: "bi-card-checklist", name: "اختبارات محاكية على موقع الأكاديمية", meta: [] }
+        ]
+      },
+      {
+        id: "mod31",
+        iconType: "doc",
+        icon: "bi-book",
+        title: "قسم القراءة (Reading)",
+        badge: "4 محاور",
+        open: false,
+        lessons: [
+          { icon: "bi-play-circle", name: "استراتيجيات واضحة للتعامل مع طبيعة الأسئلة وفهم المغزى منها وكيفية حلها", meta: [] },
+          { icon: "bi-journal-text", name: "تحليل أهم القطع المتكررة", meta: [] },
+          { icon: "bi-file-earmark-text", name: "ملفات شرح ونماذج للتدريب والاستعداد", meta: [] },
+          { icon: "bi-card-checklist", name: "اختبارات محاكية على موقع الأكاديمية", meta: [] }
+        ]
+      },
+      {
+        id: "mod41",
+        iconType: "quiz",
+        icon: "bi-headphones",
+        title: "قسم الاستماع (Listening)",
+        badge: "4 محاور",
+        open: false,
+        lessons: [
+          { icon: "bi-play-circle", name: "تحليل أنواع الأسئلة وفهم المطلوب منها", meta: [] },
+          { icon: "bi-lightbulb", name: "استراتيجيات مهمة للتعامل مع كل نوع، وخاصة التهيئة الذهنية", meta: [] },
+          { icon: "bi-file-earmark-text", name: "ملفات شرح ونماذج للتدريب والاستعداد", meta: [] },
+          { icon: "bi-card-checklist", name: "اختبارات محاكية على موقع الأكاديمية", meta: [] }
+        ]
+      },
+      {
+        id: "mod51",
+        iconType: "quiz",
+        icon: "bi-check2-square",
+        title: "بعد الانتهاء من كل قسم",
+        badge: "3 بنود",
+        open: false,
+        lessons: [
+          { icon: "bi-file-earmark-text", name: "ملفات النماذج الخاصة بالقسم بنسختين (محلولة وغير محلولة)", meta: [] },
+          { icon: "bi-play-circle", name: "محاضرات مسجلة تشرح كل نموذج بطريقة الحل السريع", meta: [] },
+          { icon: "bi-card-checklist", name: "اختبار محاكٍ على كل نموذج مع إمكانية تكرار الاختبار أكثر من مرة", meta: [] }
+        ]
+      }
+    ]
+  },
+
+  instructors: {
+    teamTitle: "د. عايد السطوحي",
+    teamSubtitle: "مؤسس أكاديمية عايد للتدريب • مدرب ستيب منذ 2014",
+    mainAvatar: "",
+    bio: "<b>د. عايد السطوحي</b> مدرب ومحاضر متخصص في التدريب والتأهيل لاختبار <b>STEP</b>، ومؤسس أكاديمية عايد للتدريب (Ayed Academy). حاصل على ليسانس الآداب والتربية (قسم اللغة الإنجليزية) من جامعة المنصورة، وماجستير في إدارة الأعمال والتخطيط الاستراتيجي. بدأ التدريب على STEP منذ <b>2014</b>، وأصبح من أبرز المدربين في هذا المجال، حيث درّب عشرات الآلاف من الطلاب.",
+    stats: [
+      { value: "2014", icon: "bi-calendar-check-fill", iconColor: "#f59e0b", label: "بداية التدريب على STEP" },
+      { value: "88,195", icon: "bi-people-fill", iconColor: "#16a34a", label: "مشترك" },
+      { value: "5.0", icon: "bi-star-fill", iconColor: "#0ea5e9", label: "تقييم الدورة" }
+    ],
+    team: [
+      { name: "د. عايد السطوحي", gender: "male", title: "مؤسس أكاديمية عايد للتدريب - ليسانس الآداب والتربية (اللغة الإنجليزية) جامعة المنصورة - ماجستير في إدارة الأعمال والتخطيط الاستراتيجي", exp: "مدرب ستيب منذ 2014", avatar: "https://ui-avatars.com/api/?name=Ayed&background=003A5E&color=fff&size=88&bold=true", span2: true }
+    ],
+    tags: [
+      { icon: "bi-camera-video", color: "#0ea5e9", text: "محاضرات لايف على Zoom" },
+      { icon: "bi-whatsapp", color: "#25D366", text: "دعم 24 ساعة" },
+      { icon: "bi-file-earmark-text", color: "#7c3aed", text: "ملفات محدثة" },
+      { icon: "bi-laptop", color: "#0ea5e9", text: "موقع محاكٍ للاختبار" },
+      { icon: "bi-translate", color: "#f59e0b", text: "1300 كلمة + كبسولة إنقاذ" }
+    ]
+  },
+
+  schedule: [
+    { week: "أسبوع تمهيدي", icon: "bi-flag", title: "المحاضرات التمهيدية", meta: "ملف المحاضرات التمهيدية + اختبار تحديد مستوى" },
+    { week: "3 أسابيع", icon: "bi-camera-video", title: "المحاضرات الأساسية", meta: "15 محاضرة أساسية • من السبت إلى الثلاثاء، الساعة 9" },
+    { week: "المراجعة", icon: "bi-lightbulb", title: "محاضرات المراجعة", meta: "من الأحد إلى الأربعاء، الساعة 5:00" }
+  ],
+
+  freeFiles: [
+    { icon: "bi-file-earmark-pdf-fill", title: "الملف المجاني من أكاديمية عايد", desc: "اضغط على الزر واملأ بياناتك وسيصلك الملف مباشرة بعد الإرسال", size: "ملف مجاني", pages: "يصلك مباشرة بعد الإرسال", href: "#" }
+  ],
+
+  courseGroups: {
+    telegram: {
+      name: "جروب ستيب - أكاديمية عايد",
+      subtitle: "جروب تيليجرام الدورة",
+      desc: "انضم لجروب التليجرام الآن: قروب مناقشات مع المدربين للإجابة على كافة استفساراتك، مع تواصل ودعم فني على مدار الساعة ومتابعة حتى موعد اختبارك.",
+      link: "https://t.me/ayed_acadmey",
+      features: [
+        { icon: "bi-chat-dots-fill", text: "مناقشات مع المدربين" },
+        { icon: "bi-question-circle-fill", text: "إجابة على كافة استفساراتك" },
+        { icon: "bi-headset", text: "دعم فني على مدار الساعة" },
+        { icon: "bi-calendar-check", text: "متابعة حتى موعد اختبارك" }
+      ]
+    }
+  },
+
+  freeTests: [
+    { icon: "bi-clipboard-check", iconBg: "#e3f2fd", iconColor: "#1565c0", title: "اختبار تحديد المستوى", desc: "يلي الملف التمهيدي لمعرفة نقاط ضعفك والتركيز عليها", btn: "ضمن الاشتراك", href: "#" },
+    { icon: "bi-journal-text", iconBg: "#fff3e0", iconColor: "#e65100", title: "اختبار محاكٍ بعد كل محاضرة أساسية", desc: "على موقع الأكاديمية لقياس مستواك", btn: "ضمن الاشتراك", href: "#" },
+    { icon: "bi-headphones", iconBg: "#e8f5e9", iconColor: "#2e7d32", title: "اختبار محاكٍ على كل نموذج", desc: "لتتدرب على وقت الأسئلة، مع إمكانية تكرار الاختبار أكثر من مرة", btn: "ضمن الاشتراك", href: "#" }
+  ],
+
+  reviewsImages: [
+    "https://ayedacademy.co/storage/review_images/1775048000_69cd15407953d.jpg",
+    "https://ayedacademy.co/storage/review_images/1775048000_69cd154079fbe.jpg",
+    "https://ayedacademy.co/storage/review_images/1775048000_69cd15407a0a2.jpg",
+    "https://ayedacademy.co/storage/review_images/1775048000_69cd15407a114.jpg",
+    "https://ayedacademy.co/storage/review_images/1775048000_69cd15407a19c.jpg"
+  ],
+
+  faq: [
+    { id: "faq11", q: "ما هو اختبار ستيب (STEP) ولماذا يُطلب؟", a: "ستيب اختبار لقياس كفايات اللغة الإنجليزية يقدمه المركز الوطني للقياس (قياس)، وتطلبه الجامعات والجهات للقبول والترقيات والابتعاث.", open: true },
+    { id: "faq21", q: "كم عدد أسئلة اختبار ستيب وما توزيعها؟", a: "عدد الأسئلة 100 سؤال اختيار من متعدد، موزعة على 20 استماع و40 قراءة و40 قرامر.", open: false },
+    { id: "faq31", q: "كم تستغرق دورة اختبار ستيب من أكاديمية عايد؟", a: "أسبوع تمهيدي + 3 أسابيع من المحاضرات اللايف، بمحاضرات تتراوح بين ساعة وساعة ونصف.", open: false },
+    { id: "faq41", q: "كيف أسجل في اختبار ستيب؟", a: "أنشئ حساب المستفيد في موقع قياس، واختر موعد ستيب والمركز، ثم سدّد الرسوم إلكترونيًا. والتسجيل متاح طوال العام.", open: false },
+    { id: "faq51", q: "كم رسوم اختبار ستيب ومدة صلاحية نتيجته؟", a: "الرسوم 150 ريالًا، وصلاحية النتيجة 3 سنوات من تاريخ الاختبار، ويحق لك أداؤه حتى 10 مرات خلال هذه المدة.", open: false },
+    { id: "faq61", q: "ما مميزات الاشتراك لدينا؟", a: "تواصل ودعم فني على مدار الساعة ومتابعة حتى موعد اختبارك، وقروب مناقشات مع المدربين للإجابة على كافة استفساراتك، والدورة لايف (بث مباشر) على تطبيق زووم وتُسجَّل المحاضرات للرجوع إليها وقتما شئت وتظل بحسابك طوال مدة الاشتراك (120 يومًا)، مع إمكانية الدفع الأونلاين والتفعيل الفوري للاشتراك دون انتظار.", open: false }
+  ]
+};
+
+/* ============================================
+   رسم الصفحة من البيانات
+   ============================================ */
+function setTextSpan(el, text) {
+  if (!el) return;
+  const span = el.querySelector("span");
+  if (span) span.textContent = text;
+  else el.textContent = text;
+}
+
+function renderPage() {
+  const d = COURSE_DATA;
+  const ov = d.overview || {};
+  const sl = d.sectionLabels || {};
+
+  // Breadcrumb
+  const bc = document.getElementById("breadcrumbList1");
+  if (bc && d.breadcrumb) {
+    bc.innerHTML = d.breadcrumb.map(item => {
+      if (item.active) return `<li class="breadcrumb-item active" aria-current="page">${item.label}</li>`;
+      const icon = item.icon ? `<i class="bi ${item.icon} me-1"></i> ` : "";
+      return `<li class="breadcrumb-item"><a href="${item.href || '#'}">${icon}${item.label}</a></li>`;
+    }).join("");
+  }
+
+  // Title + badge
+  document.getElementById("courseTitleText1").textContent = d.title;
+  const badgeText = document.getElementById("courseBadgeText1");
+  if (badgeText) badgeText.textContent = d.badge;
+
+  // CTA labels
+  const ctaP = document.getElementById("ctaPrimaryLabel1");
+  if (ctaP) ctaP.textContent = d.ctaPrimaryLabel || "اشترك برايفت";
+  const ctaS = document.getElementById("ctaSecondaryLabel1");
+  if (ctaS) ctaS.textContent = d.ctaSecondaryLabel || "استعرض محتوى الدورة";
+  const secureNote = document.getElementById("securePayNoteText1");
+  if (secureNote) secureNote.textContent = d.securePayNote || "";
+
+  // Pre-alert
+  const preTitle = document.getElementById("preAlertTitle1");
+  const preList = document.getElementById("preAlertList1");
+  if (preTitle && d.preAlert) preTitle.textContent = d.preAlert.title;
+  if (preList && d.preAlert) {
+    preList.innerHTML = d.preAlert.items.map(item => {
+      const html = item.replace("{phone}", `<a href="tel:${d.supportPhone}" class="phone-dotted1" title="اضغط للاتصال"><i class="bi bi-telephone-fill" style="font-size:12px;"></i> ${d.supportPhone}</a>`);
+      return `<li> ${html}</li>`;
+    }).join("");
+  }
+
+  // Nav tabs
+  const navTab = document.getElementById("nav-tab1");
+  if (navTab && d.navTabs) {
+    navTab.innerHTML = d.navTabs.map(t => `
+      <button class="nav-link${t.active ? " active" : ""}" id="${t.id}" data-scroll-target="${t.target}" type="button" role="tab"><i class="bi ${t.icon}"></i> ${t.label}</button>
+    `).join("");
+  }
+
+  // Overview texts
+  setTextSpan(document.getElementById("overviewSectionBadge1"), ov.sectionBadge || "");
+  const introTitle = document.getElementById("overviewIntroTitle1");
+  if (introTitle) setTextSpan(introTitle, ov.introTitle || "");
+  const p1 = document.getElementById("overviewIntroP1");
+  if (p1) p1.innerHTML = ov.introP1 || "";
+  const p2 = document.getElementById("overviewIntroP2");
+  if (p2) p2.innerHTML = `${ov.introP2Before || ""}<a href="${ov.levelTestHref || '#'}" class="highlightLink1">${ov.levelTestText || ""}</a>${ov.introP2After || ""}`;
+  setTextSpan(document.getElementById("overviewFeaturesTitle1"), ov.featuresTitle || "");
+  const accessMain = document.getElementById("accessMain1");
+  if (accessMain) accessMain.textContent = ov.accessMain || "";
+  const accessSub = document.getElementById("accessSub1");
+  if (accessSub) accessSub.innerHTML = `${ov.accessSubPrefix || ""}<b id="overviewPrice1">${d.price}</b>${ov.accessSubSuffix || ""}`;
+  setTextSpan(document.getElementById("overviewAudienceTitle1"), ov.audienceTitle || "");
+  const audNote = document.getElementById("overviewAudienceNote1");
+  if (audNote) audNote.innerHTML = `<i class="bi bi-info-circle-fill"></i> ${ov.audienceNote || ""}`;
+  setTextSpan(document.getElementById("overviewPillarsTitle1"), ov.pillarsTitle || "");
+  setTextSpan(document.getElementById("overviewWhyTitle1"), ov.whyTitle || "");
+  setTextSpan(document.getElementById("suitableTitle1"), ov.suitableTitle || "");
+  const suitIntro = document.getElementById("suitableIntro1");
+  if (suitIntro) suitIntro.textContent = ov.suitableIntro || "";
+  setTextSpan(document.getElementById("suitableYesHead1"), ov.suitableYesHead || "");
+  setTextSpan(document.getElementById("suitableNoHead1"), ov.suitableNoHead || "");
+  setTextSpan(document.getElementById("includesOverviewTitle1"), ov.includesTitle || "");
+
+  // Section labels
+  setTextSpan(document.getElementById("curriculumSectionBadge1"), sl.curriculumBadge || "");
+  setTextSpan(document.getElementById("curriculumSectionTitle1"), sl.curriculumTitle || "");
+  setTextSpan(document.getElementById("instructorSectionBadge1"), sl.instructorBadge || "");
+  setTextSpan(document.getElementById("scheduleSectionBadge1"), sl.scheduleBadge || "");
+  setTextSpan(document.getElementById("scheduleSectionTitle1"), sl.scheduleTitle || "");
+  const scheduleMeta = document.getElementById("scheduleMeta1");
+  if (scheduleMeta && sl.scheduleMeta) {
+    scheduleMeta.innerHTML = sl.scheduleMeta.map(m => `<span><i class="bi ${m.icon}"></i> ${m.text}</span>`).join("");
+  }
+  const scheduleNote = document.getElementById("scheduleNote1");
+  if (scheduleNote) {
+    const sp = scheduleNote.querySelector("span");
+    if (sp) sp.textContent = sl.scheduleNote || "";
+  }
+  const scheduleDl = document.getElementById("scheduleDownloadLabel1");
+  if (scheduleDl) scheduleDl.textContent = sl.scheduleDownload || "";
+  setTextSpan(document.getElementById("freeFilesSectionBadge1"), sl.freeFilesBadge || "");
+  setTextSpan(document.getElementById("freeFilesSectionTitle1"), sl.freeFilesTitle || "");
+  const freeFilesNote = document.getElementById("freeFilesNote1");
+  if (freeFilesNote) {
+    const sp = freeFilesNote.querySelector("span");
+    if (sp) sp.textContent = sl.freeFilesNote || "";
+  }
+  setTextSpan(document.getElementById("groupsSectionBadge1"), sl.groupsBadge || "");
+  setTextSpan(document.getElementById("groupsSectionTitle1"), sl.groupsTitle || "");
+  const groupsMeta = document.getElementById("groupsSectionMeta1");
+  if (groupsMeta) {
+    const sp = groupsMeta.querySelector("span");
+    if (sp) sp.textContent = sl.groupsMeta || "";
+  }
+  setTextSpan(document.getElementById("freeTestsSectionBadge1"), sl.freeTestsBadge || "");
+  setTextSpan(document.getElementById("freeTestsSectionTitle1"), sl.freeTestsTitle || "");
+  const freeTestsMeta = document.getElementById("freeTestsMeta1");
+  if (freeTestsMeta) freeTestsMeta.textContent = sl.freeTestsMeta || "";
+  setTextSpan(document.getElementById("resultsSectionBadge1"), sl.resultsBadge || "");
+  const resultsTitle = document.getElementById("resultsTitle1");
+  if (resultsTitle) resultsTitle.textContent = sl.resultsTitle || "";
+  setTextSpan(document.getElementById("resultsGrowth1"), sl.resultsGrowth || "");
+  const resultsSub = document.getElementById("resultsSub1");
+  if (resultsSub) resultsSub.textContent = sl.resultsSub || "";
+  const avgLbl = document.getElementById("avgScoreLabel1");
+  if (avgLbl) avgLbl.textContent = sl.avgScoreLabel || "";
+  const sucLbl = document.getElementById("successStoriesLabel1");
+  if (sucLbl) sucLbl.textContent = sl.successStoriesLabel || "";
+  setTextSpan(document.getElementById("faqSectionBadge1"), sl.faqBadge || "");
+  setTextSpan(document.getElementById("faqSectionTitle1"), sl.faqTitle || "");
+
+  // Buy box / sticky / mobile
+  setTextSpan(document.getElementById("buyBoxTitle1"), d.buyBoxTitle || "");
+  setTextSpan(document.getElementById("buyBoxBadge1"), d.buyBoxBadge || "");
+  const buyBtnLabel = document.getElementById("buyBtnLabel1");
+  if (buyBtnLabel) buyBtnLabel.textContent = d.buyBtnLabel || "احجز الآن";
+  setTextSpan(document.getElementById("includesSideTitle1"), d.includesSideTitle || "");
+  const includesDur = document.getElementById("includesDurationBadge1");
+  if (includesDur) includesDur.textContent = d.includesDurationBadge || "";
+  const durSide = document.getElementById("durationSideLabel1");
+  if (durSide) durSide.textContent = d.durationSideLabel || "المدة";
+  const secureSide = document.getElementById("securePayNoteSide1");
+  if (secureSide) {
+    const sp = secureSide.querySelector("span");
+    if (sp) sp.textContent = d.securePayNoteSide || "";
+  }
+  setTextSpan(document.getElementById("mobileSaveBadge1"), d.mobileSaveBadge || "");
+  const stickyTitle = document.getElementById("stickyTitle1");
+  if (stickyTitle) stickyTitle.textContent = d.stickyTitle || "";
+  setTextSpan(document.getElementById("installmentsLabel1"), d.installmentsLabel || "");
+  setTextSpan(document.getElementById("stickyCta1"), d.buyBtnLabel || "احجز الآن");
+
+  // Meta
+  const metaEl = document.getElementById("courseMetaPro1");
+  metaEl.innerHTML = d.meta.map(m => `
+    <span style="display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;color:#475569">
+      <i class="bi ${m.icon}" style="font-size:16px;color:#9ca3af"></i> ${m.text}${m.small ? ` <small style="color:#6b7280">${m.small}</small>` : ""}
+    </span>
+  `).join("");
+
+  // YouTube
+  const yt = document.getElementById("courseYoutube1");
+  yt.setAttribute("data-videoid", d.videoId);
+  const thumb = yt.querySelector(".youtube-thumbnail1");
+  if (thumb) thumb.style.backgroundImage = `url('https://img.youtube.com/vi/${d.videoId}/hqdefault.jpg')`;
+
+  // Prices
+  const save = d.oldPrice - d.price;
+  document.getElementById("ctaPrice1").textContent = d.price;
+  const ovPrice = document.getElementById("overviewPrice1");
+  if (ovPrice) ovPrice.textContent = d.price;
+  const sideImg = document.getElementById("sidebarCourseImg1");
+  if (sideImg && d.courseImage) sideImg.src = d.courseImage;
+  document.getElementById("sidebarOldPrice1").textContent = d.oldPrice.toFixed(2) + " ريال";
+  document.getElementById("sidebarCurrentPrice1").innerHTML = d.price.toFixed(2) + ` <small style="font-size:14px;font-weight:600;color:#5a6d80">${d.currency}</small>`;
+  document.getElementById("sidebarSave1").innerHTML = `<i class="bi bi-check-circle-fill"></i> وفرت ${save} ر.س - ${Math.round(save / d.oldPrice * 100)}%`;
+  document.getElementById("sidebarDuration1").textContent = d.durationLabel;
+  document.getElementById("sidebarBuyPrice1").textContent = d.price;
+  document.getElementById("mobileCurrentPrice1").innerHTML = d.price.toFixed(2) + ` <small>${d.currency}</small>`;
+  document.getElementById("mobileOldPrice1").textContent = d.oldPrice + " ر.س";
+  document.getElementById("stickyOldPrice1").textContent = d.oldPrice.toFixed(2) + " ر.س";
+  document.getElementById("stickyCurrentPrice1").textContent = d.price.toFixed(2) + " ر.س";
+  document.getElementById("avgScore1").textContent = d.avgScore;
+  document.getElementById("successStories1").textContent = d.successStories;
+
+  // Features
+  document.getElementById("privateFeaturesGrid1").innerHTML = d.features.map(f => `
+    <div class="privateFeatureItem1"><i class="bi ${f.icon}"></i><div><b>${f.title}</b><span>${f.desc}</span></div></div>
+  `).join("");
+
+  // Audience
+  document.getElementById("privateAudienceGrid1").innerHTML = d.audience.map(a => `
+    <div class="privateAudienceItem1"><i class="bi ${a.icon}"></i><b>${a.title}</b><span style="font-size:11px;color:#64748b">${a.sub}</span></div>
+  `).join("");
+
+  // Pillars
+  document.getElementById("privatePillarsGrid1").innerHTML = d.pillars.map(p => `
+    <div class="privatePillar1"><div class="privatePillar__num1">${p.num}</div><div><b>${p.title}</b><span>${p.desc}</span></div></div>
+  `).join("");
+
+  // Why
+  document.getElementById("whyPrivateList1").innerHTML = d.whyPrivate.map(w => `
+    <li><i class="bi bi-check-circle-fill"></i> ${w}</li>
+  `).join("");
+
+  // Suitable
+  document.getElementById("suitableYes1").innerHTML = d.suitableYes.map(s => `
+    <li><i class="bi bi-check-circle-fill" style="color:#16a34a"></i><span>${s}</span></li>
+  `).join("");
+  document.getElementById("suitableNo1").innerHTML = d.suitableNo.map(s => `
+    <li><i class="bi bi-x-circle" style="color:#ef4444"></i><span>${s}</span></li>
+  `).join("");
+
+  // Includes overview
+  document.getElementById("includesOverviewGrid1").innerHTML = d.includesOverview.map(i => `
+    <div class="includesOverview__item1"><i class="bi ${i.icon}"></i><div><b>${i.title}</b><span>${i.desc}</span></div></div>
+  `).join("");
+
+  // Includes side
+  document.getElementById("includesProGrid1").innerHTML = d.includesSide.map(i => `
+    <div class="includesPro__item1"><i class="bi ${i.icon}"></i><div class="includesPro__item__text1"><small>${i.small}</small><b>${i.bold}</b></div></div>
+  `).join("");
+
+  // Curriculum
+  document.getElementById("curriculumMeta1").innerHTML = `
+    <span><i class="bi bi-collection-play"></i> ${d.curriculum.modulesCount} وحدات</span>
+    <span><i class="bi bi-play-circle"></i> ${d.curriculum.lessonsCount} درس</span>
+    <span><i class="bi bi-clock-history"></i> ${d.curriculum.hours} ساعة</span>
+  `;
+  document.getElementById("courseAccordion1").innerHTML = d.curriculum.modules.map(m => `
+    <div class="accordion-item">
+      <h2 class="accordion-header">
+        <button class="accordion-button ${m.open ?"" : "collapsed"}" type="button" data-bs-toggle="collapse" data-bs-target="#${m.id}">
+          <span class="moduleIcon1 ${m.iconType}"><i class="bi ${m.icon}"></i></span>
+          <span>${m.title}</span>
+          <span class="ms-auto badge bg-light text-dark border" style="font-size:11px">${m.badge}</span>
+        </button>
+      </h2>
+      <div id="${m.id}" class="accordion-collapse collapse ${m.open ?"show" : ""}" data-bs-parent="#courseAccordion1">
+        <div class="lessonList1">
+          ${m.lessons.map(l => `
+            <div class="lessonRow1">
+              <div class="lessonRow__left1">
+                <span class="lessonRow__icon1"><i class="bi ${l.icon}"></i></span>
+                <span class="lessonRow__name1">${l.name}</span>
+              </div>
+              <div class="lessonRow__meta1">
+                ${(l.meta || []).map(mt => `<span><i class="bi ${mt.icon}"></i> ${mt.text}</span>`).join("")}
+              </div>
+            </div>
+          `).join("")}
+        </div>
+      </div>
+    </div>
+  `).join("");
+
+  // Instructors
+  document.getElementById("instructorTeamTitle1").textContent = d.instructors.teamTitle;
+  document.getElementById("instructorTeamSubtitle1").textContent = d.instructors.teamSubtitle;
+  document.getElementById("mainInstructorAvatar1").innerHTML = `<i class="bi bi-person-video3" aria-hidden="true"></i><span class="verifyBadge1" title="حساب موثّق"><i class="bi bi-check-lg"></i></span>`;
+  document.getElementById("instructorBio1").innerHTML = d.instructors.bio;
+  document.getElementById("instructorTeamGrid1").innerHTML = d.instructors.team.map(t => `
+    <div class="instructorTeamCard1"${t.span2 ? ' style="grid-column: span 2"' : ""}>
+      <div class="instructorTeamCard__avatar1"><img src="${t.avatar}" alt="${t.name}"></div>
+      <div class="instructorTeamCard__info1"><b>${t.name}</b><span>${t.title}</span><small>${t.exp}</small></div>
+    </div>
+  `).join("");
+
+  // Schedule
+  document.getElementById("scheduleGrid1").innerHTML = d.schedule.map(s => `
+    <div class="scheduleItem1">
+      <div class="scheduleItem__week1">${s.week}</div>
+      <div class="scheduleItem__title1"><i class="bi ${s.icon}"></i> ${s.title}</div>
+      <div class="scheduleItem__meta1">${s.meta}</div>
+    </div>
+  `).join("");
+
+  // Free PDF files
+  const freeFilesBadge = document.getElementById("freeFilesCountBadge1");
+  if (freeFilesBadge) freeFilesBadge.innerHTML = `<i class="bi bi-download"></i> ${d.freeFiles.length} ملفات جاهزة`;
+  document.getElementById("freeFilesList1").innerHTML = d.freeFiles.map(f => `
+    <div class="freeFileCard1">
+      <div class="freeFileCard__icon1"><i class="bi ${f.icon}"></i></div>
+      <div class="freeFileCard__body1">
+        <b>${f.title}</b>
+        <span>${f.desc}</span>
+        <div class="freeFileCard__meta1">
+          <em><i class="bi bi-file-earmark"></i> ${f.size}</em>
+          <em><i class="bi bi-journal-text"></i> ${f.pages}</em>
+        </div>
+      </div>
+      <a href="${f.href}" class="freeFileCard__btn1" download><i class="bi bi-download"></i> تحميل</a>
+    </div>
+  `).join("");
+
+  // Course groups (Telegram)
+  const tg = d.courseGroups.telegram;
+  document.getElementById("courseGroupsList1").innerHTML = `
+    <div class="telegramGroupCard1">
+      <div class="telegramGroupCard__top1">
+        <div class="telegramGroupCard__logo1"><i class="bi bi-telegram"></i></div>
+        <div>
+          <h5 class="telegramGroupCard__title1">${tg.name}</h5>
+          <p class="telegramGroupCard__sub1">${tg.subtitle}</p>
+        </div>
+      </div>
+      <div class="telegramGroupCard__body1">
+        <p class="telegramGroupCard__desc1">${tg.desc}</p>
+        <div class="telegramGroupCard__features1">
+          ${tg.features.map(ft => `
+            <div class="telegramGroupCard__feat1"><i class="bi ${ft.icon}"></i><span>${ft.text}</span></div>
+          `).join("")}
+        </div>
+        <a href="${tg.link}" target="_blank" rel="noopener noreferrer" class="telegramGroupCard__cta1">
+          <i class="bi bi-telegram"></i> انضم لجروب التيليجرام الآن
+        </a>
+        <div class="telegramGroupCard__note1"><i class="bi bi-lock-fill"></i> جروب رسمي • إدارة أكاديمية عايد • مناسب لطلاب البرايفت فقط</div>
+      </div>
+    </div>
+  `;
+
+  // Free tests
+  document.getElementById("freeTestsList1").innerHTML = d.freeTests.map(t => `
+    <div class="freeTestCard1">
+      <div class="freeTestCard__icon1" style="background:${t.iconBg};color:${t.iconColor}"><i class="bi ${t.icon}"></i></div>
+      <div class="freeTestCard__body1"><b>${t.title}</b><span>${t.desc}</span></div>
+      <a href="${t.href}" class="freeTestCard__btn1">${t.btn}</a>
+    </div>
+  `).join("");
+
+  // Reviews carousel
+  const totalReviews = d.reviewsImages.length;
+  document.getElementById("reviewsIndicators1").innerHTML = d.reviewsImages.map((_, i) => `
+    <button type="button" data-bs-target="#reviewsCarousel1" data-bs-slide-to="${i}" class="${i === 0 ?"active" : ""}" ${i === 0 ? 'aria-current="true"' : ""} aria-label="شريحة ${i + 1}"></button>
+  `).join("");
+  document.getElementById("reviewsInner1").innerHTML = d.reviewsImages.map((src, i) => `
+    <div class="carousel-item ${i === 0 ?"active" : ""}"><img src="${src}" alt="نتائج الطلاب ${i + 1}"></div>
+  `).join("");
+  const counterEl = document.getElementById("reviewsCounterText1");
+  if (counterEl) counterEl.innerHTML = `<b>1</b> / ${totalReviews}`;
+  const reviewsCarouselEl = document.getElementById("reviewsCarousel1");
+  if (reviewsCarouselEl) {
+    reviewsCarouselEl.addEventListener("slid.bs.carousel", function (e) {
+      const idx = e.to + 1;
+      if (counterEl) counterEl.innerHTML = `<b>${idx}</b> / ${totalReviews}`;
+      document.querySelectorAll("#reviewsIndicators1 button").forEach((btn, i) => {
+        btn.classList.toggle("active", i === e.to);
+      });
+    });
+  }
+
+  // FAQ
+  document.getElementById("faqAccordion1").innerHTML = d.faq.map(f => `
+    <div class="accordion-item" style="margin-bottom:10px">
+      <h2 class="accordion-header">
+        <button class="accordion-button ${f.open ?"" : "collapsed"}" type="button" data-bs-toggle="collapse" data-bs-target="#${f.id}">${f.q}</button>
+      </h2>
+      <div id="${f.id}" class="accordion-collapse collapse ${f.open ?"show" : ""}" data-bs-parent="#faqAccordion1">
+        <div style="padding:14px 18px;background:#fcfdfe;font-size:13px;color:#334155">${f.a}</div>
+      </div>
+    </div>
+  `).join("");
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+  renderPage();
+
+  // YouTube play
+  function playYoutubeContainer(container) {
+    if (!container || container.classList.contains("is-playing1")) return;
+    const videoId = container.getAttribute("data-videoid") || container.dataset.videoid;
+    if (!videoId) return;
+    container.classList.add("is-playing1");
+    const iframe = document.createElement("iframe");
+    iframe.src = "https://www.youtube.com/embed/" + videoId + "?autoplay=1&rel=0&modestbranding=1&playsinline=1";
+    iframe.title = "YouTube video player";
+    iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    iframe.allowFullscreen = true;
+    iframe.setAttribute("allowfullscreen", "");
+    iframe.setAttribute("frameborder", "0");
+    iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+    iframe.style.cssText = "position:absolute;inset:0;width:100%;height:100%;border:0;z-index:5;background:#000";
+    container.innerHTML = "";
+    container.appendChild(iframe);
+  }
+  document.querySelectorAll(".youtube-container1").forEach(function (container) {
+    var videoId = container.getAttribute("data-videoid");
+    if (!videoId) return;
+    var thumb = container.querySelector(".youtube-thumbnail1");
+    if (thumb) {
+      var testImg = new Image();
+      testImg.onload = function () {
+        if (testImg.naturalWidth > 200) {
+          thumb.style.backgroundImage = "url('https://img.youtube.com/vi/" + videoId + "/maxresdefault.jpg')";
+        }
+      };
+      testImg.src = "https://img.youtube.com/vi/" + videoId + "/maxresdefault.jpg";
+    }
+    container.addEventListener("click", function (e) {
+      e.preventDefault();
+      e.stopPropagation();
+      playYoutubeContainer(container);
+    });
+    container.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        playYoutubeContainer(container);
+      }
+    });
+  });
+
+  // Tabs scroll + scroll-spy
+  const navLinks = Array.from(document.querySelectorAll("#nav-tab1 .nav-link"));
+  const navTabEl = document.getElementById("nav-tab1");
+  let isScrollingByClick = false;
+  let clickScrollTimer = null;
+
+  function setActiveNavLink(link, fromScroll) {
+    if (!link || link.classList.contains("active")) {
+      if (link && fromScroll) centerActiveTab(link);
+      return;
+    }
+    navLinks.forEach(l => l.classList.remove("active"));
+    link.classList.add("active");
+    centerActiveTab(link);
+  }
+
+  function centerActiveTab(link) {
+    if (!navTabEl || !link) return;
+    const tabRect = navTabEl.getBoundingClientRect();
+    const linkRect = link.getBoundingClientRect();
+    const offset = (linkRect.left + linkRect.right) / 2 - (tabRect.left + tabRect.right) / 2;
+    navTabEl.scrollBy({ left: offset, behavior: "smooth" });
+  }
+
+  function scrollToSection(target) {
+    if (!target) return;
+    const yOffset = -130;
+    const y = target.getBoundingClientRect().top + window.pageYOffset + yOffset;
+    window.scrollTo({ top: y, behavior: "smooth" });
+  }
+
+  navLinks.forEach(link => {
+    link.addEventListener("click", function (e) {
+      e.preventDefault();
+      const target = document.querySelector(this.dataset.scrollTarget);
+      isScrollingByClick = true;
+      if (clickScrollTimer) clearTimeout(clickScrollTimer);
+      setActiveNavLink(this, false);
+      scrollToSection(target);
+      clickScrollTimer = setTimeout(function () { isScrollingByClick = false; }, 900);
+    });
+  });
+
+  // زر استعرض محتوى الدورة — سكرول لمحتوى الدورة
+  const btnShow = document.getElementById("btnShowCurriculum1");
+  if (btnShow) {
+    btnShow.addEventListener("click", function (e) {
+      e.preventDefault();
+      const target = document.getElementById("nav-curriculum1");
+      isScrollingByClick = true;
+      if (clickScrollTimer) clearTimeout(clickScrollTimer);
+      scrollToSection(target);
+      const curriculumLink = document.getElementById("nav-curriculum-tab1");
+      if (curriculumLink) setActiveNavLink(curriculumLink, false);
+      clickScrollTimer = setTimeout(function () { isScrollingByClick = false; }, 900);
+    });
+  }
+
+  // أثناء السكرول: فعّل التاب المناسب وحرّك شريط التبويبات عليه
+  const spySections = navLinks
+    .map(link => ({ link, section: document.querySelector(link.dataset.scrollTarget) }))
+    .filter(item => item.section);
+
+  function updateActiveTabOnScroll() {
+    if (isScrollingByClick || !spySections.length) return;
+    const marker = 140;
+    let current = spySections[0];
+    for (let i = 0; i < spySections.length; i++) {
+      const top = spySections[i].section.getBoundingClientRect().top;
+      if (top <= marker) current = spySections[i];
+    }
+    if (current && current.link) setActiveNavLink(current.link, true);
+  }
+
+  let spyTicking = false;
+  window.addEventListener("scroll", function () {
+    if (spyTicking) return;
+    spyTicking = true;
+    requestAnimationFrame(function () {
+      updateActiveTabOnScroll();
+      spyTicking = false;
+    });
+  }, { passive: true });
+  updateActiveTabOnScroll();
+
+  // Sticky buy box
+  const buyBox = document.getElementById("buyBox1");
+  const includesSide = document.getElementById("includesProSide1");
+  const placeholder = document.getElementById("boxBuyPlaceholder1");
+  if (buyBox && includesSide && placeholder) {
+    const updateFixed = () => {
+      const includesRect = includesSide.getBoundingClientRect();
+      const shouldFix = includesRect.bottom < 100;
+      if (shouldFix && window.innerWidth >= 992) {
+        if (!buyBox.classList.contains("is-fixed1")) {
+          placeholder.style.height = buyBox.offsetHeight + 16 + "px";
+          placeholder.classList.add("is-active1");
+          buyBox.classList.add("is-fixed1");
+        }
+      } else {
+        buyBox.classList.remove("is-fixed1");
+        placeholder.classList.remove("is-active1");
+        placeholder.style.height = "0px";
+      }
+    };
+    window.addEventListener("scroll", updateFixed, { passive: true });
+    window.addEventListener("resize", updateFixed);
+    updateFixed();
+  }
+
+  var stickyBar = document.getElementById("desktopStickyBar1");
+  var heroAnchor = document.querySelector(".boxBuy1 .buyButton1");
+  if (stickyBar && heroAnchor && "IntersectionObserver" in window) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) { stickyBar.classList.remove("is-visible1"); }
+        else if (entry.boundingClientRect.top < 0) { stickyBar.classList.add("is-visible1"); }
+      });
+    }, { threshold: 0 });
+    observer.observe(heroAnchor);
+  }
+  var sectionNav = document.querySelector(".tabsProNav1");
+  if (sectionNav) {
+    window.addEventListener("scroll", function () {
+      var rect = sectionNav.getBoundingClientRect();
+      sectionNav.classList.toggle("is-stuck1", rect.top <= 0);
+    }, { passive: true });
+  }
+
+  // انيميشن هيدر المحاضرين — بيبي بلو + particles
+  (function initInstructorCoverAnim() {
+    const canvas = document.getElementById("instructorCoverCanvas1");
+    const cover = canvas && canvas.parentElement;
+    if (!canvas || !cover) return;
+    const ctx = canvas.getContext("2d");
+    let particles = [];
+    let raf;
+
+    function resize() {
+      const w = cover.offsetWidth;
+      const h = cover.offsetHeight;
+      canvas.width = w * (window.devicePixelRatio || 1);
+      canvas.height = h * (window.devicePixelRatio || 1);
+      canvas.style.width = w + "px";
+      canvas.style.height = h + "px";
+      ctx.setTransform(window.devicePixelRatio || 1, 0, 0, window.devicePixelRatio || 1, 0, 0);
+      const count = Math.min(28, Math.floor((w * h) / 1800));
+      particles = [];
+      for (let i = 0; i < count; i++) {
+        particles.push({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          r: Math.random() * 2.2 + 0.6,
+          vx: (Math.random() - 0.5) * 0.28,
+          vy: (Math.random() - 0.5) * 0.22,
+          a: Math.random() * 0.35 + 0.15
+        });
+      }
+    }
+
+    function draw() {
+      const w = cover.offsetWidth;
+      const h = cover.offsetHeight;
+      ctx.clearRect(0, 0, w, h);
+      particles.forEach((p, i) => {
+        p.x += p.vx;
+        p.y += p.vy;
+        if (p.x < 0 || p.x > w) p.vx *= -1;
+        if (p.y < 0 || p.y > h) p.vy *= -1;
+        for (let j = i + 1; j < particles.length; j++) {
+          const q = particles[j];
+          const dx = p.x - q.x, dy = p.y - q.y;
+          const dist = Math.sqrt(dx * dx + dy * dy);
+          if (dist < 70) {
+            ctx.beginPath();
+            ctx.strokeStyle = `rgba(255,255,255,${(1 - dist / 70) * 0.18})`;
+            ctx.lineWidth = 0.7;
+            ctx.moveTo(p.x, p.y);
+            ctx.lineTo(q.x, q.y);
+            ctx.stroke();
+          }
+        }
+        ctx.beginPath();
+        ctx.fillStyle = `rgba(255,255,255,${p.a + 0.15})`;
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.beginPath();
+        ctx.fillStyle = `rgba(125,211,252,${p.a * 0.55})`;
+        ctx.arc(p.x, p.y, p.r * 0.55, 0, Math.PI * 2);
+        ctx.fill();
+      });
+      raf = requestAnimationFrame(draw);
+    }
+
+    resize();
+    draw();
+    window.addEventListener("resize", resize);
+  })();
+});
+</script>
+</body>
+</html>
